@@ -1,0 +1,438 @@
+{
+  "model_version": "v1.0",
+  "model_name": "XGBoost (uncalibrated, refit train+val)",
+  "base_model": "XGBoost",
+  "selection_rule": "highest ROC-AUC on the chronological validation set; sigmoid calibration kept if test Brier improves without ROC-AUC loss > 0.005",
+  "calibrated": false,
+  "generated_at": "2026-12-20T17:25:12+00:00",
+  "best_params": {
+    "Logistic Regression": {
+      "clf__C": 1.0,
+      "clf__class_weight": "balanced"
+    },
+    "Random Forest": {
+      "clf__n_estimators": 250,
+      "clf__min_samples_leaf": 5,
+      "clf__max_features": 0.4,
+      "clf__max_depth": 14,
+      "clf__class_weight": null
+    },
+    "XGBoost": {
+      "clf__subsample": 0.8,
+      "clf__reg_lambda": 1.0,
+      "clf__n_estimators": 500,
+      "clf__min_child_weight": 5,
+      "clf__max_depth": 6,
+      "clf__learning_rate": 0.03,
+      "clf__colsample_bytree": 1.0
+    },
+    "LightGBM": {
+      "clf__subsample_freq": 1,
+      "clf__subsample": 0.8,
+      "clf__reg_lambda": 0.0,
+      "clf__num_leaves": 31,
+      "clf__n_estimators": 300,
+      "clf__min_child_samples": 100,
+      "clf__learning_rate": 0.03,
+      "clf__colsample_bytree": 0.7
+    }
+  },
+  "cv_roc_auc": {
+    "Logistic Regression": 0.7273,
+    "Random Forest": 0.7327,
+    "XGBoost": 0.7357,
+    "LightGBM": 0.7389
+  },
+  "numeric_features": [
+    "user_rating",
+    "user_max_rating",
+    "problem_rating",
+    "user_tag_acceptance_rate",
+    "user_tag_attempt_count",
+    "user_overall_acceptance_rate",
+    "user_contest_participation",
+    "problem_solved_count",
+    "days_since_last_practice",
+    "problem_num_tags",
+    "rating_diff",
+    "abs_rating_diff",
+    "log_tag_attempt_count",
+    "tag_minus_overall_rate"
+  ],
+  "raw_numeric_features": [
+    "user_rating",
+    "user_max_rating",
+    "problem_rating",
+    "user_tag_acceptance_rate",
+    "user_tag_attempt_count",
+    "user_overall_acceptance_rate",
+    "user_contest_participation",
+    "problem_solved_count",
+    "days_since_last_practice",
+    "problem_num_tags"
+  ],
+  "engineered_features": [
+    "rating_diff",
+    "abs_rating_diff",
+    "log_tag_attempt_count",
+    "tag_minus_overall_rate"
+  ],
+  "tag_features": [
+    "tag__greedy",
+    "tag__math",
+    "tag__implementation",
+    "tag__dp",
+    "tag__constructive_algorithms",
+    "tag__data_structures",
+    "tag__brute_force",
+    "tag__binary_search",
+    "tag__sortings",
+    "tag__graphs",
+    "tag__dfs_and_similar",
+    "tag__trees",
+    "tag__number_theory",
+    "tag__combinatorics",
+    "tag__strings",
+    "tag__bitmasks",
+    "tag__two_pointers",
+    "tag__dsu",
+    "tag__geometry",
+    "tag__divide_and_conquer",
+    "tag__games",
+    "tag__shortest_paths",
+    "tag__probabilities",
+    "tag__hashing",
+    "tag__flows"
+  ],
+  "top_tags": [
+    "greedy",
+    "math",
+    "implementation",
+    "dp",
+    "constructive algorithms",
+    "data structures",
+    "brute force",
+    "binary search",
+    "sortings",
+    "graphs",
+    "dfs and similar",
+    "trees",
+    "number theory",
+    "combinatorics",
+    "strings",
+    "bitmasks",
+    "two pointers",
+    "dsu",
+    "geometry",
+    "divide and conquer",
+    "games",
+    "shortest paths",
+    "probabilities",
+    "hashing",
+    "flows"
+  ],
+  "feature_names": [
+    "user_rating",
+    "user_max_rating",
+    "problem_rating",
+    "user_tag_acceptance_rate",
+    "user_tag_attempt_count",
+    "user_overall_acceptance_rate",
+    "user_contest_participation",
+    "problem_solved_count",
+    "days_since_last_practice",
+    "problem_num_tags",
+    "rating_diff",
+    "abs_rating_diff",
+    "log_tag_attempt_count",
+    "tag_minus_overall_rate",
+    "tag__greedy",
+    "tag__math",
+    "tag__implementation",
+    "tag__dp",
+    "tag__constructive_algorithms",
+    "tag__data_structures",
+    "tag__brute_force",
+    "tag__binary_search",
+    "tag__sortings",
+    "tag__graphs",
+    "tag__dfs_and_similar",
+    "tag__trees",
+    "tag__number_theory",
+    "tag__combinatorics",
+    "tag__strings",
+    "tag__bitmasks",
+    "tag__two_pointers",
+    "tag__dsu",
+    "tag__geometry",
+    "tag__divide_and_conquer",
+    "tag__games",
+    "tag__shortest_paths",
+    "tag__probabilities",
+    "tag__hashing",
+    "tag__flows"
+  ],
+  "dataset": {
+    "records": 216056,
+    "train_rows": 151239,
+    "val_rows": 32408,
+    "test_rows": 32409,
+    "users": 300,
+    "problems": 10229,
+    "attempted_records": 75182,
+    "sampled_negative_records": 140874,
+    "negative_ratio_per_positive": 2,
+    "acceptance_rate": 0.3262,
+    "attempted_acceptance_rate": 0.9375
+  },
+  "split": {
+    "train_end_ts": 1783842097,
+    "val_end_ts": 1791699699,
+    "train_end_date": "2026-07-12",
+    "val_end_date": "2026-10-11",
+    "split_fractions": [
+      0.7,
+      0.15,
+      0.15
+    ]
+  },
+  "metrics_validation": [
+    {
+      "model": "XGBoost",
+      "accuracy": 0.728,
+      "precision": 0.5727,
+      "recall": 0.6729,
+      "f1": 0.6188,
+      "roc_auc": 0.784,
+      "pr_auc": 0.6208,
+      "brier": 0.1817,
+      "log_loss": 0.5412
+    },
+    {
+      "model": "Random Forest",
+      "accuracy": 0.7293,
+      "precision": 0.5777,
+      "recall": 0.65,
+      "f1": 0.6117,
+      "roc_auc": 0.7828,
+      "pr_auc": 0.6166,
+      "brier": 0.1815,
+      "log_loss": 0.5418
+    },
+    {
+      "model": "LightGBM",
+      "accuracy": 0.7276,
+      "precision": 0.5722,
+      "recall": 0.6723,
+      "f1": 0.6182,
+      "roc_auc": 0.7825,
+      "pr_auc": 0.6224,
+      "brier": 0.1825,
+      "log_loss": 0.5437
+    },
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.6483,
+      "precision": 0.479,
+      "recall": 0.8221,
+      "f1": 0.6053,
+      "roc_auc": 0.7708,
+      "pr_auc": 0.6068,
+      "brier": 0.2467,
+      "log_loss": 0.7306
+    }
+  ],
+  "metrics_test_models": [
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.6087,
+      "precision": 0.4449,
+      "recall": 0.7662,
+      "f1": 0.5629,
+      "roc_auc": 0.7215,
+      "pr_auc": 0.5735,
+      "brier": 0.2691,
+      "log_loss": 0.8225
+    },
+    {
+      "model": "Random Forest",
+      "accuracy": 0.6874,
+      "precision": 0.5204,
+      "recall": 0.6286,
+      "f1": 0.5694,
+      "roc_auc": 0.7289,
+      "pr_auc": 0.5649,
+      "brier": 0.2011,
+      "log_loss": 0.5872
+    },
+    {
+      "model": "XGBoost",
+      "accuracy": 0.6845,
+      "precision": 0.5161,
+      "recall": 0.6506,
+      "f1": 0.5756,
+      "roc_auc": 0.7242,
+      "pr_auc": 0.561,
+      "brier": 0.2059,
+      "log_loss": 0.6013
+    },
+    {
+      "model": "LightGBM",
+      "accuracy": 0.6854,
+      "precision": 0.5172,
+      "recall": 0.6516,
+      "f1": 0.5767,
+      "roc_auc": 0.7224,
+      "pr_auc": 0.5709,
+      "brier": 0.205,
+      "log_loss": 0.5981
+    },
+    {
+      "model": "XGBoost (uncalibrated, refit train+val)",
+      "accuracy": 0.7067,
+      "precision": 0.5477,
+      "recall": 0.6217,
+      "f1": 0.5824,
+      "roc_auc": 0.7333,
+      "pr_auc": 0.5925,
+      "brier": 0.1961,
+      "log_loss": 0.5802
+    }
+  ],
+  "final_test_metrics": {
+    "model": "XGBoost (uncalibrated, refit train+val)",
+    "accuracy": 0.7067,
+    "precision": 0.5477,
+    "recall": 0.6217,
+    "f1": 0.5824,
+    "roc_auc": 0.7333,
+    "pr_auc": 0.5925,
+    "brier": 0.1961,
+    "log_loss": 0.5802
+  },
+  "confusion_matrix": [
+    [
+      16279,
+      5472
+    ],
+    [
+      4032,
+      6626
+    ]
+  ],
+  "calibration_comparison_test": [
+    {
+      "model": "XGBoost (uncalibrated, refit train+val)",
+      "accuracy": 0.7067,
+      "precision": 0.5477,
+      "recall": 0.6217,
+      "f1": 0.5824,
+      "roc_auc": 0.7333,
+      "pr_auc": 0.5925,
+      "brier": 0.1961,
+      "log_loss": 0.5802
+    },
+    {
+      "model": "XGBoost (sigmoid-calibrated, train+val CV)",
+      "accuracy": 0.6877,
+      "precision": 0.5216,
+      "recall": 0.606,
+      "f1": 0.5607,
+      "roc_auc": 0.7104,
+      "pr_auc": 0.546,
+      "brier": 0.2021,
+      "log_loss": 0.5917
+    }
+  ],
+  "topk_recommendation": [
+    {
+      "metric": "Top-3 hit rate (any accepted in top-3)",
+      "eligible_users": 257,
+      "value": 0.9416,
+      "random_baseline": 0.3289
+    },
+    {
+      "metric": "Top-5 hit rate (any accepted in top-5)",
+      "eligible_users": 242,
+      "value": 0.9752,
+      "random_baseline": 0.3289
+    },
+    {
+      "metric": "Top-10 hit rate (any accepted in top-10)",
+      "eligible_users": 222,
+      "value": 0.9955,
+      "random_baseline": 0.3289
+    }
+  ],
+  "unseen_generalisation": [
+    {
+      "subset": "test: unseen user AND unseen problem",
+      "rows": 10,
+      "roc_auc": NaN,
+      "brier": NaN,
+      "accuracy@0.5": NaN
+    },
+    {
+      "subset": "test: seen user, unseen problem",
+      "rows": 192,
+      "roc_auc": 0.7099,
+      "brier": 0.1509,
+      "accuracy@0.5": 0.7917
+    },
+    {
+      "subset": "test: unseen user, seen problem",
+      "rows": 7547,
+      "roc_auc": 0.6088,
+      "brier": 0.2439,
+      "accuracy@0.5": 0.6356
+    },
+    {
+      "subset": "test: all rows",
+      "rows": 32409,
+      "roc_auc": 0.7333,
+      "brier": 0.1961,
+      "accuracy@0.5": 0.7067
+    }
+  ],
+  "feature_importance": {
+    "problem_solved_count": 0.1589,
+    "user_max_rating": 0.05971,
+    "tag__implementation": 0.04361,
+    "problem_rating": 0.0416,
+    "problem_num_tags": 0.03796,
+    "tag__greedy": 0.03738,
+    "tag__sortings": 0.03626,
+    "tag__brute_force": 0.03597,
+    "tag__games": 0.03269,
+    "tag__math": 0.0317,
+    "tag__bitmasks": 0.02968,
+    "rating_diff": 0.029,
+    "user_contest_participation": 0.02887,
+    "user_overall_acceptance_rate": 0.02791,
+    "tag__binary_search": 0.02709,
+    "tag__data_structures": 0.02661,
+    "user_tag_attempt_count": 0.02641,
+    "user_rating": 0.02591,
+    "tag__constructive_algorithms": 0.02518,
+    "tag__strings": 0.02433
+  },
+  "sample_request": {
+    "user_rating": 1800,
+    "user_max_rating": 1950,
+    "problem_rating": 1900,
+    "tag": "dynamic programming",
+    "user_tag_acceptance_rate": 0.42,
+    "user_tag_attempt_count": 35,
+    "user_overall_acceptance_rate": 0.61,
+    "user_contest_participation": 25,
+    "problem_solved_count": 1200,
+    "days_since_last_practice": 3.0,
+    "problem_num_tags": 2
+  },
+  "sample_response": {
+    "success_probability": 0.8776,
+    "recommendation": "Suitable",
+    "confidence": "High",
+    "model_version": "v1.0"
+  }
+}

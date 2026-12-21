@@ -1,0 +1,59 @@
+{
+  "generated_at": "2026-12-20T17:17:51+00:00",
+  "problemset": {
+    "problemset_raw": 11612,
+    "dropped_missing_rating": 368,
+    "dropped_missing_tags": 162,
+    "problemset_kept": 11082,
+    "problemset_dropped": 530
+  },
+  "raw": {
+    "eligible_user_dirs_selected": 300,
+    "raw_submissions": 171768,
+    "excluded_verdict_SKIPPED": 761,
+    "dropped_sub_missing_problem_ids": 33,
+    "excluded_verdict_REJECTED": 13,
+    "excluded_verdict_missing": 1,
+    "excluded_verdict_TESTING": 1,
+    "users_with_status": 300,
+    "valid_submissions_before_dedup": 170959,
+    "duplicate_submission_ids_removed": 0
+  },
+  "records": {
+    "submissions_dropped_unrated_or_unknown_problem": 22137,
+    "submissions_model_eligible": 148822,
+    "model_records": 216056,
+    "model_records_duplicate_pairs_removed": 0,
+    "duplicate_user_problem_pairs": 0,
+    "class_balance_accept_rate": 0.3262,
+    "attempted_records": 75182,
+    "sampled_negative_records": 140874,
+    "attempted_accept_rate": 0.9375,
+    "sampled_negative_ratio": 2,
+    "sampled_negative_rating_window": 150,
+    "cold_start_records": 9194,
+    "low_confidence_tag_records": 29320,
+    "users_in_records": 300,
+    "problems_in_records": 10229,
+    "missing_user_rating": 18555,
+    "missing_user_max_rating": 18555,
+    "missing_user_overall_acceptance_rate": 840,
+    "missing_user_tag_acceptance_rate": 12104,
+    "missing_days_since_last_practice": 840
+  },
+  "users_profiled": 300,
+  "thresholds": {
+    "cold_start_prior_submissions": 20,
+    "low_confidence_tag_attempts": 5,
+    "days_since_practice_cap": 365.0,
+    "excluded_verdicts": [
+      "REJECTED",
+      "SKIPPED",
+      "TESTING"
+    ]
+  },
+  "split_time_range": {
+    "min_first_attempt": 1434646020,
+    "max_first_attempt": 1797784111
+  }
+}

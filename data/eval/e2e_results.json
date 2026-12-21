@@ -1,0 +1,603 @@
+{
+  "generated_at": "2026-12-21T13:05:18+00:00",
+  "backend": "http://127.0.0.1:8000",
+  "frontend": "http://127.0.0.1:8501",
+  "total_checks": 35,
+  "passed": 35,
+  "failed": 0,
+  "duration_seconds": 30.0,
+  "llm_mode": "gemini",
+  "agent_run_id": "829bfb3af65d4c0b8a07a2a844f2fc5d",
+  "agent_latency_ms": 14075,
+  "predict_sample": {
+    "success_probability": 0.3825,
+    "recommendation": "Too Difficult",
+    "confidence": "High",
+    "model_version": "v1.0",
+    "prediction_id": "6b2923f036459a07341e6f1b",
+    "cold_start": false,
+    "low_confidence_tag": false,
+    "resolved_tag": "dp",
+    "profile_used": false,
+    "warnings": [],
+    "features_used": {
+      "user_rating": 1800.0,
+      "user_max_rating": 1800.0,
+      "problem_rating": 1900.0,
+      "tag": "dp",
+      "tags": [
+        "dp"
+      ],
+      "user_tag_acceptance_rate": 0.42,
+      "user_tag_attempt_count": 35.0,
+      "user_overall_acceptance_rate": 0.61,
+      "user_contest_participation": null,
+      "problem_solved_count": null,
+      "days_since_last_practice": null,
+      "problem_num_tags": null
+    },
+    "created_at": "2026-12-21T13:04:48+00:00"
+  },
+  "agent_handle": "tkt0506tkt",
+  "agent_user_context": {
+    "user_id": "tkt0506tkt",
+    "handle": "tkt0506tkt",
+    "user_rating": 1800.0,
+    "rating_source": "request",
+    "user_max_rating": 2149,
+    "contests_participated": 134,
+    "overall_acceptance_rate": 0.4583,
+    "target_tag_stats": {
+      "attempts": 216,
+      "accepted": 111,
+      "acceptance_rate": 0.5139
+    },
+    "target_tag": "dp",
+    "display_tag": "Dynamic Programming",
+    "difficulty_min": 1800,
+    "difficulty_max": 2100,
+    "daily_problems": 3,
+    "top_k": 5,
+    "goal": "Prepare for the next Div. 2 contest and strengthen interval DP",
+    "knowledge_question": null,
+    "save_plan": true,
+    "generate_report": true,
+    "use_llm": true,
+    "cold_start": false,
+    "days_since_last_practice": 34.86,
+    "profile_available": true,
+    "candidate_count": 8
+  },
+  "agent_recommendations": [
+    {
+      "rank": 1,
+      "problem_key": "1509C",
+      "contest_id": 1509,
+      "problem_index": "C",
+      "name": "The Sports Festival",
+      "url": "https://codeforces.com/problemset/problem/1509/C",
+      "rating": 1800,
+      "tags": [
+        "dp",
+        "greedy"
+      ],
+      "primary_tag": "dp",
+      "success_probability": 0.7381,
+      "recommendation": "Suitable",
+      "confidence": "High",
+      "reason": "Model estimate 74% (Suitable, High confidence). Problem rating 1800 vs learner rating 1800 (+0); historical tag acceptance: 51% over 216 prior attempts.",
+      "in_study_plan": true
+    },
+    {
+      "rank": 2,
+      "problem_key": "161D",
+      "contest_id": 161,
+      "problem_index": "D",
+      "name": "Distance in Tree",
+      "url": "https://codeforces.com/problemset/problem/161/D",
+      "rating": 1800,
+      "tags": [
+        "dfs and similar",
+        "dp",
+        "trees"
+      ],
+      "primary_tag": "dfs and similar",
+      "success_probability": 0.7586,
+      "recommendation": "Suitable",
+      "confidence": "High",
+      "reason": "Model estimate 76% (Suitable, High confidence). Problem rating 1800 vs learner rating 1800 (+0); historical tag acceptance: 51% over 216 prior attempts.",
+      "in_study_plan": true
+    },
+    {
+      "rank": 3,
+      "problem_key": "607B",
+      "contest_id": 607,
+      "problem_index": "B",
+      "name": "Zuma",
+      "url": "https://codeforces.com/problemset/problem/607/B",
+      "rating": 1900,
+      "tags": [
+        "dp"
+      ],
+      "primary_tag": "dp",
+      "success_probability": 0.8351,
+      "recommendation": "Suitable",
+      "confidence": "High",
+      "reason": "Model estimate 84% (Suitable, High confidence). Problem rating 1900 vs learner rating 1800 (-100); historical tag acceptance: 51% over 216 prior attempts.",
+      "in_study_plan": true
+    },
+    {
+      "rank": 4,
+      "problem_key": "1036C",
+      "contest_id": 1036,
+      "problem_index": "C",
+      "name": "Classy Numbers",
+      "url": "https://codeforces.com/problemset/problem/1036/C",
+      "rating": 1900,
+      "tags": [
+        "combinatorics",
+        "dp"
+      ],
+      "primary_tag": "combinatorics",
+      "success_probability": 0.8563,
+      "recommendation": "Suitable",
+      "confidence": "High",
+      "reason": "Model estimate 86% (Suitable, High confidence). Problem rating 1900 vs learner rating 1800 (-100); historical tag acceptance: 51% over 216 prior attempts.",
+      "in_study_plan": false
+    },
+    {
+      "rank": 5,
+      "problem_key": "5C",
+      "contest_id": 5,
+      "problem_index": "C",
+      "name": "Longest Regular Bracket Sequence",
+      "url": "https://codeforces.com/problemset/problem/5/C",
+      "rating": 1900,
+      "tags": [
+        "constructive algorithms",
+        "data structures",
+        "dp",
+        "greedy",
+        "sortings",
+        "strings"
+      ],
+      "primary_tag": "constructive algorithms",
+      "success_probability": 0.8793,
+      "recommendation": "Suitable",
+      "confidence": "High",
+      "reason": "Model estimate 88% (Suitable, High confidence). Problem rating 1900 vs learner rating 1800 (-100); historical tag acceptance: 51% over 216 prior attempts.",
+      "in_study_plan": false
+    }
+  ],
+  "agent_plan_steps": [
+    {
+      "tool": "predict_problem_success",
+      "category": "prediction",
+      "title": "Predict solve probability for each candidate",
+      "reason": "Candidates are available, so the model evaluates each one through the /predict API."
+    },
+    {
+      "tool": "retrieve_algorithm_knowledge",
+      "category": "retrieval",
+      "title": "Retrieve study guidance for the target tag",
+      "reason": "A focused knowledge question about 'dp' grounds the advice in citable passages."
+    },
+    {
+      "tool": "save_study_plan",
+      "category": "action",
+      "title": "Save the study plan",
+      "reason": "The learner consented to saving the plan; it is stored in the plans collection."
+    },
+    {
+      "tool": "generate_practice_report",
+      "category": "action",
+      "title": "Generate a Markdown practice report",
+      "reason": "The learner requested a report; it is saved in MongoDB for later review."
+    }
+  ],
+  "agent_plan_id": "6b29240936459a07341e6f2a",
+  "agent_report_id": "6b29240936459a07341e6f2b",
+  "agent_report_title": "Practice Report - Dynamic Programming",
+  "agent_report_chars": 4559,
+  "agent_answer": "### Recommendation summary\nWelcome back! Based on your target to strengthen Dynamic Programming (specifically interval DP) within your rating range (1800–2100), here are your personalized recommendations and study guidelines. \n\n*Note: Model-predicted success probabilities are statistical estimates only and do not guarantee a definite result.*\n\n---\n\n### Recommended problems\nHere are your top daily problem recommendations, selected using our candidate selection policy targeting the challenge sweet spot around a 0.65 success probability:\n\n* **The Sports Festival** (1509C, rating 1800)\n  * **Predicted Probability:** 74% (High confidence) [Model Prediction]\n  * **Reason:** Matches your current rating of 1800 with a historical tag acceptance rate of 51% across 216 prior DP attempts.\n* **Distance in Tree** (161D, rating 1800)\n  * **Predicted Probability:** 76% (High confidence) [Model Prediction]\n  * **Reason:** Suited for your level, bridging tree structures and dynamic programming at an 1800 rating.\n* **Zuma** (607B, rating 1900)\n  * **Predicted Probability:** 84% (High confidence) [Model Prediction]\n  * **Reason:** A classic interval DP problem slightly below your historical peak rating, offering great practice for range transitions.\n\n---\n\n### Knowledge base guidance\nTo help with your interval DP preparation, keep the following core concepts in mind:\n* **State Definition:** Interval DP solves problems where subproblems are contiguous ranges. Define your state with two endpoints (`dp[l][r]`) and any small extra info needed, ensuring larger intervals are built from strictly smaller ones [1, 2].\n* **Complexity Constraints:** For $n \\le 500$, an $O(n^3)$ interval DP can pass with a small constant factor by using iterative loop orders (length, $l$, $k$) and flat array storage. If $n \\le 3000$ and Knuth's conditions are met, an $O(n^2)$ optimization is required [3].\n\n---\n\n### Study plan and next steps\nTool results confirm that your customized 7-day study plan (`6b29240936459a07341e6f2a`) and practice report (`6b29240936459a07341e6f2b`) have been successfully saved! \n\n**Next steps:**\n1. Begin Day 1 by tackling the three recommended problems in order, spending 35–40 minutes on each before looking at hints.\n2. Follow the schedule through re-implementation, virtual contests, and upsolving over the week.",
+  "agent_answer_chars": 2330,
+  "agent_warnings": [],
+  "agent_knowledge": {
+    "question": "What are the core state transition patterns and optimization techniques for interval dynamic programming at the 1800-2100 rating range?",
+    "citations": [
+      {
+        "index": 1,
+        "chunk_id": "cur-interval-dynamic-programming-001",
+        "title": "Interval Dynamic Programming - Overview and Complexity",
+        "section": "What is interval dynamic programming?",
+        "source_url": "https://cp-algorithms.com/dynamic_programming/intro-to-dp.html",
+        "license": "CC BY 4.0 (original text); underlying references CC BY-SA 4.0",
+        "score": 0.7001
+      },
+      {
+        "index": 2,
+        "chunk_id": "cur-interval-dynamic-programming-002",
+        "title": "Interval Dynamic Programming - Overview and Complexity",
+        "section": "How should the state be defined?",
+        "source_url": "https://cp-algorithms.com/dynamic_programming/intro-to-dp.html",
+        "license": "CC BY 4.0 (original text); underlying references CC BY-SA 4.0",
+        "score": 0.5504
+      },
+      {
+        "index": 3,
+        "chunk_id": "cur-interval-dynamic-programming-006",
+        "title": "Interval Dynamic Programming - Overview and Complexity",
+        "section": "Choosing an interval DP approach under contest constraints",
+        "source_url": "https://cp-algorithms.com/dynamic_programming/intro-to-dp.html",
+        "license": "CC BY 4.0 (original text); underlying references CC BY-SA 4.0",
+        "score": 0.4968
+      }
+    ],
+    "answer": "Summary from the retrieved knowledge-base passages (offline extractive mode):\n- Interval dynamic programming (also called range DP) is a technique for problems whose subproblems are contiguous ranges of an array or a sequence. The state is defined by two endpoints, usually written as `dp[l][r]`, and stores the best answer (minimum cost, maximum score, number of ways, or feasibility) for the subarray from index `l` to index `r` inclusive. [1]\n- A good interval DP state has three parts: the two endpoints `l` and `r`, and a small amount of extra information if the problem needs it (for example, which side a matching bracket ended on, or whether the interval has already been combined). The state must be defined so that every larger interval can be built from strictly smaller intervals. [2]\n- If n <= 500, an O(n^3) interval DP may pass only with a small constant factor; prefer iterative loops in the order length, l, k and store the table as a flat array when possible. If n <= 3000 and the transition satisfies Knuth's conditions, an O(n^2) optimized DP is required. [3]"
+  },
+  "sample_recommendation": {
+    "rank": 1,
+    "problem_key": "1509C",
+    "contest_id": 1509,
+    "problem_index": "C",
+    "name": "The Sports Festival",
+    "url": "https://codeforces.com/problemset/problem/1509/C",
+    "rating": 1800,
+    "tags": [
+      "dp",
+      "greedy"
+    ],
+    "primary_tag": "dp",
+    "success_probability": 0.7381,
+    "recommendation": "Suitable",
+    "confidence": "High",
+    "reason": "Model estimate 74% (Suitable, High confidence). Problem rating 1800 vs learner rating 1800 (+0); historical tag acceptance: 51% over 216 prior attempts.",
+    "in_study_plan": true
+  },
+  "checks": [
+    {
+      "name": "GET /health returns ok",
+      "passed": true,
+      "detail": "{\"model\": {\"ready\": true, \"load_error\": null, \"version\": \"v1.0\", \"model_type\": \"XGBoost (uncalibrated, refit train+val)\"}, \"database\": {\"ok\": true, \"mode\": \"mongodb\", \"counts\": {\"predictions\": 18, \"rag_queries\": 13, \"agent_runs\": 2, \"plans\": 2, \"reports\": 2, \"feedback\": 2}}, \"vector_store\": {\"mode\":"
+    },
+    {
+      "name": "model ready",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "vector store has chunks",
+      "passed": true,
+      "detail": "chunks=645"
+    },
+    {
+      "name": "database reachable",
+      "passed": true,
+      "detail": "mongodb"
+    },
+    {
+      "name": "POST /predict sample request",
+      "passed": true,
+      "detail": "{\"success_probability\": 0.3825, \"recommendation\": \"Too Difficult\", \"confidence\": \"High\", \"model_version\": \"v1.0\"}"
+    },
+    {
+      "name": "RAG: How should states be defined in dynamic programming?",
+      "passed": true,
+      "detail": "mode=gemini citations=3"
+    },
+    {
+      "name": "RAG: What is the typical time complexity of interval DP?",
+      "passed": true,
+      "detail": "mode=gemini citations=3"
+    },
+    {
+      "name": "RAG: What are common causes of array out-of-bounds errors in co",
+      "passed": true,
+      "detail": "mode=gemini citations=3"
+    },
+    {
+      "name": "RAG: What types of graphs is Dijkstra's algorithm suitable for?",
+      "passed": true,
+      "detail": "mode=gemini citations=3"
+    },
+    {
+      "name": "RAG: When should I use binary search on the answer?",
+      "passed": true,
+      "detail": "mode=gemini citations=3"
+    },
+    {
+      "name": "RAG abstains on out-of-domain question",
+      "passed": true,
+      "detail": "abstained=True"
+    },
+    {
+      "name": "POST /agent/chat returns 200",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "agent called tool 'predict_problem_success'",
+      "passed": true,
+      "detail": "tools=['planner', 'predict_problem_success', 'predict_problem_success', 'predict_problem_success', 'predict_problem_success', 'predict_problem_success', 'predict_problem_success', 'predict_problem_success', 'predict_problem_success', 'retrieve_algorithm_knowledge', 'save_study_plan', 'generate_practice_report', 'gemini_synthesis']"
+    },
+    {
+      "name": "agent called tool 'retrieve_algorithm_knowledge'",
+      "passed": true,
+      "detail": "tools=['planner', 'predict_problem_success', 'predict_problem_success', 'predict_problem_success', 'predict_problem_success', 'predict_problem_success', 'predict_problem_success', 'predict_problem_success', 'predict_problem_success', 'retrieve_algorithm_knowledge', 'save_study_plan', 'generate_practice_report', 'gemini_synthesis']"
+    },
+    {
+      "name": "agent called tool 'save_study_plan'",
+      "passed": true,
+      "detail": "tools=['planner', 'predict_problem_success', 'predict_problem_success', 'predict_problem_success', 'predict_problem_success', 'predict_problem_success', 'predict_problem_success', 'predict_problem_success', 'predict_problem_success', 'retrieve_algorithm_knowledge', 'save_study_plan', 'generate_practice_report', 'gemini_synthesis']"
+    },
+    {
+      "name": "agent called tool 'generate_practice_report'",
+      "passed": true,
+      "detail": "tools=['planner', 'predict_problem_success', 'predict_problem_success', 'predict_problem_success', 'predict_problem_success', 'predict_problem_success', 'predict_problem_success', 'predict_problem_success', 'predict_problem_success', 'retrieve_algorithm_knowledge', 'save_study_plan', 'generate_practice_report', 'gemini_synthesis']"
+    },
+    {
+      "name": "agent returned 5 ranked recommendations",
+      "passed": true,
+      "detail": "count=5"
+    },
+    {
+      "name": "recommendation fields present",
+      "passed": true,
+      "detail": "{\"name\": \"The Sports Festival\", \"rating\": 1800, \"success_probability\": 0.7381, \"recommendation\": \"Suitable\", \"confidence\": \"High\"}"
+    },
+    {
+      "name": "in-study-plan marks 3 problems",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "agent knowledge has citations",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "agent saved study plan",
+      "passed": true,
+      "detail": "6b29240936459a07341e6f2a"
+    },
+    {
+      "name": "agent generated practice report",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "agent final answer non-trivial",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GET /plans/{user_id} contains the new plan",
+      "passed": true,
+      "detail": "count=3"
+    },
+    {
+      "name": "GET /reports/{report_id} returns markdown",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GET /history lists the agent run",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "predictions persisted in MongoDB",
+      "passed": true,
+      "detail": "count=20"
+    },
+    {
+      "name": "POST /feedback persists feedback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GET /questions returns dp candidates",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GET /insights/summary available",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GET /insights/figures serves PNG",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GET /rag/evaluation available",
+      "passed": true,
+      "detail": "{\"num_questions\": 9, \"num_answerable\": 8, \"num_control\": 1, \"retrieval_precision_at_3_mean\": 0.958, \"retrieval_hit_at_3_rate\": 1.0, \"mean_citations_per_answer\": 3.0, \"answer_grounded_rate\": 1.0, \"answ"
+    },
+    {
+      "name": "GET /agent/tools lists 4 tools",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Frontend Streamlit health",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "Frontend page loads",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "rag_results": [
+    {
+      "question": "How should states be defined in dynamic programming?",
+      "ok": true,
+      "llm_mode": "gemini",
+      "citations": 3,
+      "top_score": 0.6246
+    },
+    {
+      "question": "What is the typical time complexity of interval DP?",
+      "ok": true,
+      "llm_mode": "gemini",
+      "citations": 3,
+      "top_score": 0.739
+    },
+    {
+      "question": "What are common causes of array out-of-bounds errors in competitive programming?",
+      "ok": true,
+      "llm_mode": "gemini",
+      "citations": 3,
+      "top_score": 0.6339
+    },
+    {
+      "question": "What types of graphs is Dijkstra's algorithm suitable for?",
+      "ok": true,
+      "llm_mode": "gemini",
+      "citations": 3,
+      "top_score": 0.6722
+    },
+    {
+      "question": "When should I use binary search on the answer?",
+      "ok": true,
+      "llm_mode": "gemini",
+      "citations": 3,
+      "top_score": 0.6139
+    }
+  ],
+  "agent_tool_calls": [
+    {
+      "step": 1,
+      "tool": "planner",
+      "category": "planning",
+      "input_summary": "handle=tkt0506tkt, tag=dp, rating=1800, band=1800-2100, candidates=8",
+      "output_summary": "planned_by=gemini; steps=['predict_problem_success', 'retrieve_algorithm_knowledge', 'save_study_plan', 'generate_practice_report']",
+      "status": "ok",
+      "duration_ms": 0,
+      "timestamp": "2026-12-21T13:05:12+00:00"
+    },
+    {
+      "step": 2,
+      "tool": "predict_problem_success",
+      "category": "prediction",
+      "input_summary": "161D Distance in Tree (rating 1800) -> POST /predict",
+      "output_summary": "probability=0.76, Suitable, confidence=High (http_api)",
+      "status": "ok",
+      "duration_ms": 325,
+      "timestamp": "2026-12-21T13:05:12+00:00"
+    },
+    {
+      "step": 3,
+      "tool": "predict_problem_success",
+      "category": "prediction",
+      "input_summary": "1509C The Sports Festival (rating 1800) -> POST /predict",
+      "output_summary": "probability=0.74, Suitable, confidence=High (http_api)",
+      "status": "ok",
+      "duration_ms": 270,
+      "timestamp": "2026-12-21T13:05:12+00:00"
+    },
+    {
+      "step": 4,
+      "tool": "predict_problem_success",
+      "category": "prediction",
+      "input_summary": "5C Longest Regular Bracket Sequence (rating 1900) -> POST /predict",
+      "output_summary": "probability=0.88, Suitable, confidence=High (http_api)",
+      "status": "ok",
+      "duration_ms": 85,
+      "timestamp": "2026-12-21T13:05:12+00:00"
+    },
+    {
+      "step": 5,
+      "tool": "predict_problem_success",
+      "category": "prediction",
+      "input_summary": "607B Zuma (rating 1900) -> POST /predict",
+      "output_summary": "probability=0.84, Suitable, confidence=High (http_api)",
+      "status": "ok",
+      "duration_ms": 72,
+      "timestamp": "2026-12-21T13:05:12+00:00"
+    },
+    {
+      "step": 6,
+      "tool": "predict_problem_success",
+      "category": "prediction",
+      "input_summary": "577B Modulo Sum (rating 1900) -> POST /predict",
+      "output_summary": "probability=0.90, Suitable, confidence=High (http_api)",
+      "status": "ok",
+      "duration_ms": 87,
+      "timestamp": "2026-12-21T13:05:12+00:00"
+    },
+    {
+      "step": 7,
+      "tool": "predict_problem_success",
+      "category": "prediction",
+      "input_summary": "1036C Classy Numbers (rating 1900) -> POST /predict",
+      "output_summary": "probability=0.86, Suitable, confidence=High (http_api)",
+      "status": "ok",
+      "duration_ms": 89,
+      "timestamp": "2026-12-21T13:05:13+00:00"
+    },
+    {
+      "step": 8,
+      "tool": "predict_problem_success",
+      "category": "prediction",
+      "input_summary": "2B The least round way (rating 2000) -> POST /predict",
+      "output_summary": "probability=0.89, Suitable, confidence=High (http_api)",
+      "status": "ok",
+      "duration_ms": 70,
+      "timestamp": "2026-12-21T13:05:13+00:00"
+    },
+    {
+      "step": 9,
+      "tool": "predict_problem_success",
+      "category": "prediction",
+      "input_summary": "1187E Tree Painting (rating 2100) -> POST /predict",
+      "output_summary": "probability=0.90, Suitable, confidence=High (http_api)",
+      "status": "ok",
+      "duration_ms": 70,
+      "timestamp": "2026-12-21T13:05:13+00:00"
+    },
+    {
+      "step": 10,
+      "tool": "retrieve_algorithm_knowledge",
+      "category": "retrieval",
+      "input_summary": "question='What are the core state transition patterns and optimization techniques for interval dynamic programming at the 1800-2100 rating range?', tag=dp, top_k=3",
+      "output_summary": "retrieved=3 passages, citations=3, grounded=True, abstained=False",
+      "status": "ok",
+      "duration_ms": 50,
+      "timestamp": "2026-12-21T13:05:13+00:00"
+    },
+    {
+      "step": 11,
+      "tool": "save_study_plan",
+      "category": "action",
+      "input_summary": "save plan '7-day Dynamic Programming study plan' with 3 problem(s) for user tkt0506tkt",
+      "output_summary": "saved to MongoDB plans collection, plan_id=6b29240936459a07341e6f2a",
+      "status": "ok",
+      "duration_ms": 9,
+      "timestamp": "2026-12-21T13:05:13+00:00"
+    },
+    {
+      "step": 12,
+      "tool": "generate_practice_report",
+      "category": "action",
+      "input_summary": "generate Markdown report for 5 recommendation(s)",
+      "output_summary": "saved report_id=6b29240936459a07341e6f2b (4559 chars)",
+      "status": "ok",
+      "duration_ms": 5,
+      "timestamp": "2026-12-21T13:05:13+00:00"
+    },
+    {
+      "step": 13,
+      "tool": "gemini_synthesis",
+      "category": "reasoning",
+      "input_summary": "synthesise answer from prediction + retrieval + action results",
+      "output_summary": "generated 2330 characters with gemini-3.5-flash-lite",
+      "status": "ok",
+      "duration_ms": 4523,
+      "timestamp": "2026-12-21T13:05:17+00:00"
+    }
+  ]
+}

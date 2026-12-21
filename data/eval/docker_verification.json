@@ -1,0 +1,37 @@
+{
+  "verified_at": "2026-12-21T21:05:00+08:00",
+  "host": "Windows + Docker Desktop (WSL2 Linux containers)",
+  "docker_version": "29.10.2",
+  "compose_version": "v5.8.1",
+  "services": ["frontend", "backend", "mongodb", "qdrant"],
+  "images": {
+    "frontend": "zeyu10/cp-advisor-frontend:latest (built from frontend/Dockerfile, pushed to public Docker Hub repository)",
+    "backend": "zeyu10/cp-advisor-backend:latest (built from backend/Dockerfile, pushed to public Docker Hub repository)",
+    "mongodb": "mongo:7",
+    "qdrant": "qdrant/qdrant:v1.12.4"
+  },
+  "docker_hub": {
+    "backend": "https://hub.docker.com/r/zeyu10/cp-advisor-backend",
+    "frontend": "https://hub.docker.com/r/zeyu10/cp-advisor-frontend",
+    "public": true,
+    "backend_digest": "sha256:fc3fa8d309655c361057283580d2a943fe5390935376c773858d56d3f76b09fd",
+    "frontend_digest": "sha256:93a77f5c6cca64b2fb7eb74e40a53c2e60e3899d8473f86cec04663f4b7ae5df"
+  },
+  "pull_only_verified": true,
+  "pull_only_flow": "docker compose down -> docker rmi local images -> docker compose pull -> docker compose up -d",
+  "health": {
+    "backend": "healthy; model ready (XGBoost v1.0); database mode mongodb; qdrant-server 645 chunks; llm gemini (gemini-3.5-flash-lite)",
+    "frontend": "healthy",
+    "mongodb": "healthy",
+    "qdrant": "running"
+  },
+  "e2e": {
+    "checks_passed": 35,
+    "checks_total": 35,
+    "duration_seconds": 30.0,
+    "llm_mode": "gemini",
+    "agent_latency_ms": 14075,
+    "agent_answer_chars": 2330,
+    "persisted_in": "MongoDB container cp-advisor-mongodb (database cp_advisor)"
+  }
+}

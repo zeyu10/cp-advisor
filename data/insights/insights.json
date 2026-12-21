@@ -1,0 +1,478 @@
+{
+  "generated_at": "2026-12-20T17:25:12+00:00",
+  "dataset": {
+    "records": 216056,
+    "train_rows": 151239,
+    "val_rows": 32408,
+    "test_rows": 32409,
+    "users": 300,
+    "problems": 10229,
+    "attempted_records": 75182,
+    "sampled_negative_records": 140874,
+    "negative_ratio_per_positive": 2,
+    "acceptance_rate": 0.3262,
+    "attempted_acceptance_rate": 0.9375,
+    "cold_start_records": 9194,
+    "low_confidence_tag_records": 29320,
+    "catalog_problems": 11082
+  },
+  "split": {
+    "train_end_ts": 1783842097,
+    "val_end_ts": 1791699699,
+    "train_end_date": "2026-07-12",
+    "val_end_date": "2026-10-11",
+    "split_fractions": [
+      0.7,
+      0.15,
+      0.15
+    ]
+  },
+  "eda": {
+    "rating_distribution": {
+      "median": 1107.5,
+      "mean": 1136.7,
+      "min": 365.0,
+      "max": 2594.0
+    },
+    "top_correlations_with_target": {
+      "problem_solved_count": 0.268,
+      "problem_rating": -0.052,
+      "rating_diff": 0.047,
+      "problem_num_tags": 0.033,
+      "user_overall_acceptance_rate": 0.008,
+      "user_tag_acceptance_rate": 0.008,
+      "user_rating": 0.003,
+      "user_max_rating": 0.003
+    },
+    "tag_acceptance_extremes": {
+      "highest": {
+        "greedy": 0.951,
+        "math": 0.955,
+        "strings": 0.955,
+        "implementation": 0.963,
+        "sortings": 0.97
+      },
+      "lowest": {
+        "*special": 0.879,
+        "2-sat": 0.901,
+        "bitmasks": 0.91,
+        "graphs": 0.914,
+        "binary search": 0.917
+      }
+    },
+    "association_rules_top": [
+      {
+        "antecedents": "graphs, trees",
+        "consequents": "dfs and similar",
+        "support": 0.015,
+        "confidence": 0.841,
+        "lift": 12.174
+      },
+      {
+        "antecedents": "dfs and similar",
+        "consequents": "graphs, trees",
+        "support": 0.015,
+        "confidence": 0.212,
+        "lift": 12.174
+      },
+      {
+        "antecedents": "shortest paths",
+        "consequents": "graphs",
+        "support": 0.012,
+        "confidence": 0.753,
+        "lift": 11.577
+      },
+      {
+        "antecedents": "graphs",
+        "consequents": "shortest paths",
+        "support": 0.012,
+        "confidence": 0.18,
+        "lift": 11.577
+      },
+      {
+        "antecedents": "dp, trees",
+        "consequents": "dfs and similar",
+        "support": 0.017,
+        "confidence": 0.757,
+        "lift": 10.956
+      },
+      {
+        "antecedents": "dfs and similar",
+        "consequents": "dp, trees",
+        "support": 0.017,
+        "confidence": 0.24,
+        "lift": 10.956
+      },
+      {
+        "antecedents": "trees",
+        "consequents": "dfs and similar, greedy",
+        "support": 0.015,
+        "confidence": 0.291,
+        "lift": 10.543
+      },
+      {
+        "antecedents": "dfs and similar, greedy",
+        "consequents": "trees",
+        "support": 0.015,
+        "confidence": 0.554,
+        "lift": 10.543
+      },
+      {
+        "antecedents": "trees",
+        "consequents": "dfs and similar, dp",
+        "support": 0.017,
+        "confidence": 0.316,
+        "lift": 10.311
+      },
+      {
+        "antecedents": "dfs and similar, dp",
+        "consequents": "trees",
+        "support": 0.017,
+        "confidence": 0.542,
+        "lift": 10.311
+      }
+    ]
+  },
+  "clustering": {
+    "features": [
+      "rating",
+      "mean_problem_rating",
+      "log_submissions",
+      "contests",
+      "overall_acceptance",
+      "recent_form",
+      "acc_greedy",
+      "acc_math",
+      "acc_implementation",
+      "acc_dp",
+      "acc_graphs",
+      "acc_data structures",
+      "acc_binary search",
+      "acc_constructive algorithms"
+    ],
+    "k": 4,
+    "best_k_by_silhouette": 2,
+    "silhouette_by_k": {
+      "2": 0.3451,
+      "3": 0.2165,
+      "4": 0.1855,
+      "5": 0.1922,
+      "6": 0.1942,
+      "7": 0.2,
+      "8": 0.2053
+    },
+    "cluster_profile": [
+      {
+        "cluster": 0,
+        "users": 66,
+        "rating": 1123.242,
+        "mean_problem_rating": 988.503,
+        "total_submissions": 170.909,
+        "contests": 9.152,
+        "overall_acceptance": 0.745,
+        "recent_form": 0.968,
+        "acc_greedy": 0.934,
+        "acc_math": 0.876,
+        "acc_implementation": 0.92,
+        "acc_dp": 0.783,
+        "acc_graphs": 0.756,
+        "acc_data structures": 0.775,
+        "acc_binary search": 0.842,
+        "acc_constructive algorithms": 0.893,
+        "tag_rate_std": 0.069,
+        "weakest_tag": "graphs",
+        "strongest_tag": "greedy"
+      },
+      {
+        "cluster": 1,
+        "users": 111,
+        "rating": 1360.009,
+        "mean_problem_rating": 1199.73,
+        "total_submissions": 1040.784,
+        "contests": 52.766,
+        "overall_acceptance": 0.526,
+        "recent_form": 0.948,
+        "acc_greedy": 0.958,
+        "acc_math": 0.96,
+        "acc_implementation": 0.943,
+        "acc_dp": 0.911,
+        "acc_graphs": 0.608,
+        "acc_data structures": 0.919,
+        "acc_binary search": 0.926,
+        "acc_constructive algorithms": 0.934,
+        "tag_rate_std": 0.117,
+        "weakest_tag": "graphs",
+        "strongest_tag": "math"
+      },
+      {
+        "cluster": 2,
+        "users": 40,
+        "rating": 892.7,
+        "mean_problem_rating": 1029.967,
+        "total_submissions": 170.425,
+        "contests": 6.325,
+        "overall_acceptance": 0.348,
+        "recent_form": 0.784,
+        "acc_greedy": 0.423,
+        "acc_math": 0.373,
+        "acc_implementation": 0.416,
+        "acc_dp": 0.374,
+        "acc_graphs": 0.348,
+        "acc_data structures": 0.356,
+        "acc_binary search": 0.399,
+        "acc_constructive algorithms": 0.427,
+        "tag_rate_std": 0.031,
+        "weakest_tag": "graphs",
+        "strongest_tag": "constructive algorithms"
+      },
+      {
+        "cluster": 3,
+        "users": 83,
+        "rating": 966.217,
+        "mean_problem_rating": 958.436,
+        "total_submissions": 183.108,
+        "contests": 11.361,
+        "overall_acceptance": 0.508,
+        "recent_form": 0.894,
+        "acc_greedy": 0.836,
+        "acc_math": 0.724,
+        "acc_implementation": 0.838,
+        "acc_dp": 0.548,
+        "acc_graphs": 0.508,
+        "acc_data structures": 0.539,
+        "acc_binary search": 0.61,
+        "acc_constructive algorithms": 0.759,
+        "tag_rate_std": 0.136,
+        "weakest_tag": "graphs",
+        "strongest_tag": "implementation"
+      }
+    ]
+  },
+  "model_comparison": [
+    {
+      "model": "XGBoost",
+      "accuracy": 0.728,
+      "precision": 0.5727,
+      "recall": 0.6729,
+      "f1": 0.6188,
+      "roc_auc": 0.784,
+      "pr_auc": 0.6208,
+      "brier": 0.1817,
+      "log_loss": 0.5412,
+      "stage": "validation"
+    },
+    {
+      "model": "Random Forest",
+      "accuracy": 0.7293,
+      "precision": 0.5777,
+      "recall": 0.65,
+      "f1": 0.6117,
+      "roc_auc": 0.7828,
+      "pr_auc": 0.6166,
+      "brier": 0.1815,
+      "log_loss": 0.5418,
+      "stage": "validation"
+    },
+    {
+      "model": "LightGBM",
+      "accuracy": 0.7276,
+      "precision": 0.5722,
+      "recall": 0.6723,
+      "f1": 0.6182,
+      "roc_auc": 0.7825,
+      "pr_auc": 0.6224,
+      "brier": 0.1825,
+      "log_loss": 0.5437,
+      "stage": "validation"
+    },
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.6483,
+      "precision": 0.479,
+      "recall": 0.8221,
+      "f1": 0.6053,
+      "roc_auc": 0.7708,
+      "pr_auc": 0.6068,
+      "brier": 0.2467,
+      "log_loss": 0.7306,
+      "stage": "validation"
+    },
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.6087,
+      "precision": 0.4449,
+      "recall": 0.7662,
+      "f1": 0.5629,
+      "roc_auc": 0.7215,
+      "pr_auc": 0.5735,
+      "brier": 0.2691,
+      "log_loss": 0.8225,
+      "stage": "test"
+    },
+    {
+      "model": "Random Forest",
+      "accuracy": 0.6874,
+      "precision": 0.5204,
+      "recall": 0.6286,
+      "f1": 0.5694,
+      "roc_auc": 0.7289,
+      "pr_auc": 0.5649,
+      "brier": 0.2011,
+      "log_loss": 0.5872,
+      "stage": "test"
+    },
+    {
+      "model": "XGBoost",
+      "accuracy": 0.6845,
+      "precision": 0.5161,
+      "recall": 0.6506,
+      "f1": 0.5756,
+      "roc_auc": 0.7242,
+      "pr_auc": 0.561,
+      "brier": 0.2059,
+      "log_loss": 0.6013,
+      "stage": "test"
+    },
+    {
+      "model": "LightGBM",
+      "accuracy": 0.6854,
+      "precision": 0.5172,
+      "recall": 0.6516,
+      "f1": 0.5767,
+      "roc_auc": 0.7224,
+      "pr_auc": 0.5709,
+      "brier": 0.205,
+      "log_loss": 0.5981,
+      "stage": "test"
+    },
+    {
+      "model": "XGBoost (uncalibrated, refit train+val)",
+      "accuracy": 0.7067,
+      "precision": 0.5477,
+      "recall": 0.6217,
+      "f1": 0.5824,
+      "roc_auc": 0.7333,
+      "pr_auc": 0.5925,
+      "brier": 0.1961,
+      "log_loss": 0.5802,
+      "stage": "test"
+    }
+  ],
+  "chosen_model": {
+    "model_name": "XGBoost (uncalibrated, refit train+val)",
+    "base_model": "XGBoost",
+    "selection_rule": "highest ROC-AUC on the chronological validation set; sigmoid calibration kept if test Brier improves without ROC-AUC loss > 0.005",
+    "calibrated": false,
+    "best_params": {
+      "clf__subsample": 0.8,
+      "clf__reg_lambda": 1.0,
+      "clf__n_estimators": 500,
+      "clf__min_child_weight": 5,
+      "clf__max_depth": 6,
+      "clf__learning_rate": 0.03,
+      "clf__colsample_bytree": 1.0
+    },
+    "test_metrics": {
+      "model": "XGBoost (uncalibrated, refit train+val)",
+      "accuracy": 0.7067,
+      "precision": 0.5477,
+      "recall": 0.6217,
+      "f1": 0.5824,
+      "roc_auc": 0.7333,
+      "pr_auc": 0.5925,
+      "brier": 0.1961,
+      "log_loss": 0.5802
+    },
+    "topk_recommendation": [
+      {
+        "metric": "Top-3 hit rate (any accepted in top-3)",
+        "eligible_users": 257,
+        "value": 0.9416,
+        "random_baseline": 0.3289
+      },
+      {
+        "metric": "Top-5 hit rate (any accepted in top-5)",
+        "eligible_users": 242,
+        "value": 0.9752,
+        "random_baseline": 0.3289
+      },
+      {
+        "metric": "Top-10 hit rate (any accepted in top-10)",
+        "eligible_users": 222,
+        "value": 0.9955,
+        "random_baseline": 0.3289
+      }
+    ]
+  },
+  "figures": [
+    {
+      "file": "fig01_rating_distributions.png",
+      "caption": "Learner rating distribution and problem difficulty distribution"
+    },
+    {
+      "file": "fig02_acceptance_by_difficulty.png",
+      "caption": "Acceptance rate by problem rating (modelling sample) and by rating gap (attempted pairs)"
+    },
+    {
+      "file": "fig03_tag_analysis.png",
+      "caption": "Top primary tags by record count and eventual acceptance rate by tag"
+    },
+    {
+      "file": "fig04_attempts_recency.png",
+      "caption": "Eventual acceptance by number of attempts and by days since last practice"
+    },
+    {
+      "file": "fig05_rating_difficulty_heatmap.png",
+      "caption": "Acceptance rate heat map over learner rating and problem rating"
+    },
+    {
+      "file": "fig06_correlation_heatmap.png",
+      "caption": "Spearman correlation matrix of numeric features and the accepted target"
+    },
+    {
+      "file": "fig07_kmeans_silhouette_pca.png",
+      "caption": "K-Means silhouette analysis and PCA projection of learner segments"
+    },
+    {
+      "file": "fig08_cluster_profiles.png",
+      "caption": "Standardised K-Means cluster profiles for the four learner segments"
+    },
+    {
+      "file": "fig09_model_comparison_val.png",
+      "caption": "Validation ROC, precision-recall and calibration curves for the four tuned classifiers"
+    },
+    {
+      "file": "fig10_final_model_evaluation.png",
+      "caption": "Final model test evaluation: ROC, precision-recall, calibration and confusion matrix"
+    },
+    {
+      "file": "fig11_feature_importance.png",
+      "caption": "Top 18 feature importances of the final prediction model"
+    },
+    {
+      "file": "rag_evaluation.png",
+      "caption": "RAG evaluation on 9 test questions (Precision@3, keyword coverage, relevance)"
+    }
+  ],
+  "rag": {
+    "chunks": 645,
+    "evaluation": {
+      "num_questions": 9,
+      "num_answerable": 8,
+      "num_control": 1,
+      "retrieval_precision_at_3_mean": 0.958,
+      "retrieval_hit_at_3_rate": 1.0,
+      "mean_citations_per_answer": 3.0,
+      "answer_grounded_rate": 1.0,
+      "answer_unsupported_rate": 0.0,
+      "mean_keyword_coverage": 0.896,
+      "mean_auto_relevance_0_2": 2.0,
+      "mean_llm_judge_1_5": 5.0,
+      "abstention_correct_rate_on_control": 1.0,
+      "llm_modes_used": [
+        "gemini",
+        "offline_extractive"
+      ]
+    }
+  }
+}

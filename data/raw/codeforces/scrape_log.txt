@@ -1,0 +1,753 @@
+[2026-12-20T16:31:26+00:00] Downloading problemset.problems ...
+[2026-12-20T16:31:31+00:00] Problemset cached: 11612 problems
+[2026-12-20T16:31:31+00:00] Downloading user.ratedList?activeOnly=true ...
+[2026-12-20T16:31:34+00:00] Active rated list: 33823 users
+[2026-12-20T16:31:34+00:00] Sampled 340 users (target eligible: 300)
+[2026-12-20T16:31:34+00:00] Fetching user.info for sampled handles ...
+[2026-12-20T16:31:47+00:00] [1/340] user.status Ammar02 (eligible so far: 0)
+[2026-12-20T16:31:49+00:00] [1/340] user.rating Ammar02
+[2026-12-20T16:32:14+00:00] Downloading problemset.problems ...
+[2026-12-20T16:32:15+00:00] Problemset cached: 11612 problems
+[2026-12-20T16:32:15+00:00] Active rated list: 33823 users
+[2026-12-20T16:32:15+00:00] Sampled 340 users (target eligible: 300)
+[2026-12-20T16:32:15+00:00] [1/340] user.rating Ammar02
+[2026-12-20T16:32:17+00:00] [2/340] user.status gauravvgaikwad5 (eligible so far: 1)
+[2026-12-20T16:32:20+00:00] [2/340] user.rating gauravvgaikwad5
+[2026-12-20T16:32:22+00:00] [3/340] user.status arjun_lalchandani (eligible so far: 2)
+[2026-12-20T16:32:25+00:00] [3/340] user.rating arjun_lalchandani
+[2026-12-20T16:32:27+00:00] [4/340] user.status IT-25025 (eligible so far: 3)
+[2026-12-20T16:32:29+00:00] [4/340] user.rating IT-25025
+[2026-12-20T16:32:32+00:00] [5/340] user.status Supreeme (eligible so far: 4)
+[2026-12-20T16:32:34+00:00]   -> Supreeme skipped: fewer than 20 valid submissions
+[2026-12-20T16:32:34+00:00] [6/340] user.status daive2412 (eligible so far: 4)
+[2026-12-20T16:32:36+00:00]   -> daive2412 skipped: fewer than 20 valid submissions
+[2026-12-20T16:32:36+00:00] [7/340] user.status lokesh.2008 (eligible so far: 4)
+[2026-12-20T16:32:39+00:00] [7/340] user.rating lokesh.2008
+[2026-12-20T16:32:41+00:00] [8/340] user.status somplz (eligible so far: 5)
+[2026-12-20T16:32:45+00:00] [8/340] user.rating somplz
+[2026-12-20T16:32:47+00:00] [9/340] user.status aayu_ (eligible so far: 6)
+[2026-12-20T16:32:49+00:00] [9/340] user.rating aayu_
+[2026-12-20T16:32:52+00:00] [10/340] user.status GIA-2011 (eligible so far: 7)
+[2026-12-20T16:32:54+00:00] [10/340] user.rating GIA-2011
+[2026-12-20T16:32:56+00:00] [11/340] user.status xu1123 (eligible so far: 8)
+[2026-12-20T16:32:59+00:00] [11/340] user.rating xu1123
+[2026-12-20T16:33:01+00:00] [12/340] user.status Arnav_Kapoor_26115027 (eligible so far: 9)
+[2026-12-20T16:33:04+00:00]   -> Arnav_Kapoor_26115027 skipped: fewer than 20 valid submissions
+[2026-12-20T16:33:04+00:00] [13/340] user.status Fantasy___ (eligible so far: 9)
+[2026-12-20T16:33:06+00:00] [13/340] user.rating Fantasy___
+[2026-12-20T16:33:08+00:00] [14/340] user.status change_404 (eligible so far: 10)
+[2026-12-20T16:33:11+00:00] [14/340] user.rating change_404
+[2026-12-20T16:33:13+00:00] [15/340] user.status Tatsumi20088 (eligible so far: 11)
+[2026-12-20T16:33:16+00:00] [15/340] user.rating Tatsumi20088
+[2026-12-20T16:33:18+00:00] Progress: 12/300 eligible users, ineligible=3
+[2026-12-20T16:33:18+00:00] [16/340] user.status Anuj_x_code (eligible so far: 12)
+[2026-12-20T16:33:21+00:00] [16/340] user.rating Anuj_x_code
+[2026-12-20T16:33:23+00:00] [17/340] user.status arcitcyuki (eligible so far: 13)
+[2026-12-20T16:33:26+00:00] [17/340] user.rating arcitcyuki
+[2026-12-20T16:33:28+00:00] [18/340] user.status alex.chernysh (eligible so far: 14)
+[2026-12-20T16:33:30+00:00] [18/340] user.rating alex.chernysh
+[2026-12-20T16:33:33+00:00] [19/340] user.status prabal1810dubey (eligible so far: 15)
+[2026-12-20T16:33:35+00:00] [19/340] user.rating prabal1810dubey
+[2026-12-20T16:33:37+00:00] [20/340] user.status natanimn (eligible so far: 16)
+[2026-12-20T16:33:40+00:00] [20/340] user.rating natanimn
+[2026-12-20T16:33:42+00:00] [21/340] user.status rajamogilisunch (eligible so far: 17)
+[2026-12-20T16:33:45+00:00] [21/340] user.rating rajamogilisunch
+[2026-12-20T16:33:47+00:00] [22/340] user.status tayoyuva (eligible so far: 18)
+[2026-12-20T16:33:49+00:00] [22/340] user.rating tayoyuva
+[2026-12-20T16:33:52+00:00] [23/340] user.status w0925563133 (eligible so far: 19)
+[2026-12-20T16:33:54+00:00] [23/340] user.rating w0925563133
+[2026-12-20T16:33:56+00:00] [24/340] user.status Dynamic_guy (eligible so far: 20)
+[2026-12-20T16:33:59+00:00] [24/340] user.rating Dynamic_guy
+[2026-12-20T16:34:01+00:00] [25/340] user.status Iris_fluers (eligible so far: 21)
+[2026-12-20T16:34:04+00:00]   -> Iris_fluers skipped: fewer than 20 valid submissions
+[2026-12-20T16:34:04+00:00] [26/340] user.status Nurs1ner (eligible so far: 21)
+[2026-12-20T16:34:06+00:00] [26/340] user.rating Nurs1ner
+[2026-12-20T16:34:08+00:00] [27/340] user.status KusalKumar (eligible so far: 22)
+[2026-12-20T16:34:11+00:00] [27/340] user.rating KusalKumar
+[2026-12-20T16:34:13+00:00] [28/340] user.status advik07 (eligible so far: 23)
+[2026-12-20T16:34:16+00:00] [28/340] user.rating advik07
+[2026-12-20T16:34:18+00:00] [29/340] user.status Riya054btece (eligible so far: 24)
+[2026-12-20T16:34:20+00:00]   -> Riya054btece skipped: fewer than 20 valid submissions
+[2026-12-20T16:34:20+00:00] [30/340] user.status Thedung (eligible so far: 24)
+[2026-12-20T16:34:23+00:00] [30/340] user.rating Thedung
+[2026-12-20T16:34:25+00:00] Progress: 25/300 eligible users, ineligible=5
+[2026-12-20T16:34:25+00:00] [31/340] user.status Manohar_k (eligible so far: 25)
+[2026-12-20T16:34:28+00:00] [31/340] user.rating Manohar_k
+[2026-12-20T16:34:30+00:00] [32/340] user.status emy33 (eligible so far: 26)
+[2026-12-20T16:34:34+00:00] [32/340] user.rating emy33
+[2026-12-20T16:34:36+00:00] [33/340] user.status madhveshgupta (eligible so far: 27)
+[2026-12-20T16:34:46+00:00] Downloading problemset.problems ...
+[2026-12-20T16:34:46+00:00] Problemset cached: 11612 problems
+[2026-12-20T16:34:47+00:00] Active rated list: 33823 users
+[2026-12-20T16:34:47+00:00] Sampled 420 users (target eligible: 300)
+[2026-12-20T16:34:47+00:00] [2/420] user.status jerrz (eligible so far: 27)
+[2026-12-20T16:34:51+00:00] [2/420] user.rating jerrz
+[2026-12-20T16:34:53+00:00] [3/420] user.status sachit_21 (eligible so far: 28)
+[2026-12-20T16:34:56+00:00] [3/420] user.rating sachit_21
+[2026-12-20T16:34:58+00:00] [4/420] user.status off_by_one (eligible so far: 29)
+[2026-12-20T16:35:03+00:00] [4/420] user.rating off_by_one
+[2026-12-20T16:35:05+00:00] [5/420] user.status bkdn25.chongchongtre (eligible so far: 30)
+[2026-12-20T16:35:10+00:00] [5/420] user.rating bkdn25.chongchongtre
+[2026-12-20T16:35:12+00:00] [6/420] user.status dangiyatharth9 (eligible so far: 31)
+[2026-12-20T16:35:17+00:00] [6/420] user.rating dangiyatharth9
+[2026-12-20T16:35:20+00:00] [7/420] user.status DAVID830982 (eligible so far: 32)
+[2026-12-20T16:35:25+00:00] [7/420] user.rating DAVID830982
+[2026-12-20T16:35:27+00:00] [8/420] user.status Glorpolian (eligible so far: 33)
+[2026-12-20T16:35:29+00:00] [8/420] user.rating Glorpolian
+[2026-12-20T16:35:32+00:00] [9/420] user.status Procrastinator999 (eligible so far: 34)
+[2026-12-20T16:35:34+00:00] [9/420] user.rating Procrastinator999
+[2026-12-20T16:35:36+00:00] [10/420] user.status vikramseervi (eligible so far: 35)
+[2026-12-20T16:35:39+00:00] [10/420] user.rating vikramseervi
+[2026-12-20T16:35:41+00:00] [11/420] user.status Vector_Void (eligible so far: 36)
+[2026-12-20T16:35:44+00:00] [11/420] user.rating Vector_Void
+[2026-12-20T16:35:46+00:00] [12/420] user.status Anay-Jain (eligible so far: 37)
+[2026-12-20T16:35:48+00:00] [12/420] user.rating Anay-Jain
+[2026-12-20T16:35:51+00:00] Progress: 38/300 eligible users, ineligible=5
+[2026-12-20T16:35:51+00:00] [14/420] user.status TiLTovozzik (eligible so far: 38)
+[2026-12-20T16:35:56+00:00] [14/420] user.rating TiLTovozzik
+[2026-12-20T16:35:58+00:00] [15/420] user.status aka_1407 (eligible so far: 39)
+[2026-12-20T16:36:03+00:00] [15/420] user.rating aka_1407
+[2026-12-20T16:36:05+00:00] [16/420] user.status rr_manish (eligible so far: 40)
+[2026-12-20T16:36:08+00:00] [16/420] user.rating rr_manish
+[2026-12-20T16:36:10+00:00] [17/420] user.status naaaan (eligible so far: 41)
+[2026-12-20T16:36:13+00:00] [17/420] user.rating naaaan
+[2026-12-20T16:36:15+00:00] [18/420] user.status vivi._27 (eligible so far: 42)
+[2026-12-20T16:36:20+00:00] [18/420] user.rating vivi._27
+[2026-12-20T16:36:22+00:00] [19/420] user.status supriyalarokar (eligible so far: 43)
+[2026-12-20T16:36:25+00:00]   -> supriyalarokar skipped: fewer than 20 valid submissions
+[2026-12-20T16:36:25+00:00] [20/420] user.status MalWare_07 (eligible so far: 43)
+[2026-12-20T16:36:29+00:00] [20/420] user.rating MalWare_07
+[2026-12-20T16:36:32+00:00] [21/420] user.status satyamagrawal (eligible so far: 44)
+[2026-12-20T16:36:34+00:00] [21/420] user.rating satyamagrawal
+[2026-12-20T16:36:36+00:00] [22/420] user.status f0xg02 (eligible so far: 45)
+[2026-12-20T16:36:42+00:00] [22/420] user.rating f0xg02
+[2026-12-20T16:36:44+00:00] [23/420] user.status tanqianwen (eligible so far: 46)
+[2026-12-20T16:36:46+00:00] [23/420] user.rating tanqianwen
+[2026-12-20T16:36:49+00:00] [24/420] user.status gn25 (eligible so far: 47)
+[2026-12-20T16:36:51+00:00] [24/420] user.rating gn25
+[2026-12-20T16:36:53+00:00] Progress: 48/300 eligible users, ineligible=6
+[2026-12-20T16:36:53+00:00] [25/420] user.status zvHanko (eligible so far: 48)
+[2026-12-20T16:36:58+00:00] [25/420] user.rating zvHanko
+[2026-12-20T16:37:00+00:00] [26/420] user.status H1kari (eligible so far: 49)
+[2026-12-20T16:37:03+00:00] [26/420] user.rating H1kari
+[2026-12-20T16:37:05+00:00] [27/420] user.status ShubhamDidharia (eligible so far: 50)
+[2026-12-20T16:37:08+00:00] [27/420] user.rating ShubhamDidharia
+[2026-12-20T16:37:10+00:00] [28/420] user.status alkassaby (eligible so far: 51)
+[2026-12-20T16:37:15+00:00] [28/420] user.rating alkassaby
+[2026-12-20T16:37:17+00:00] [29/420] user.status git.sumitjoshi (eligible so far: 52)
+[2026-12-20T16:37:20+00:00] [29/420] user.rating git.sumitjoshi
+[2026-12-20T16:37:22+00:00] [30/420] user.status mohamed.elrock1332006 (eligible so far: 53)
+[2026-12-20T16:37:24+00:00] [30/420] user.rating mohamed.elrock1332006
+[2026-12-20T16:37:27+00:00] [31/420] user.status Princekr07 (eligible so far: 54)
+[2026-12-20T16:37:29+00:00] [31/420] user.rating Princekr07
+[2026-12-20T16:37:32+00:00] [32/420] user.status MohamedAboElKhair (eligible so far: 55)
+[2026-12-20T16:37:34+00:00] [32/420] user.rating MohamedAboElKhair
+[2026-12-20T16:37:36+00:00] [33/420] user.status nanadada12345 (eligible so far: 56)
+[2026-12-20T16:37:39+00:00]   -> nanadada12345 skipped: fewer than 20 valid submissions
+[2026-12-20T16:37:39+00:00] [34/420] user.status adriellymd (eligible so far: 56)
+[2026-12-20T16:37:43+00:00] [34/420] user.rating adriellymd
+[2026-12-20T16:37:46+00:00] [35/420] user.status Suprith_RM (eligible so far: 57)
+[2026-12-20T16:37:51+00:00] [35/420] user.rating Suprith_RM
+[2026-12-20T16:37:53+00:00] [36/420] user.status amties10 (eligible so far: 58)
+[2026-12-20T16:37:55+00:00] [36/420] user.rating amties10
+[2026-12-20T16:37:58+00:00] Progress: 59/300 eligible users, ineligible=7
+[2026-12-20T16:37:58+00:00] [37/420] user.status AabhasGupta (eligible so far: 59)
+[2026-12-20T16:38:00+00:00] [37/420] user.rating AabhasGupta
+[2026-12-20T16:38:02+00:00] [38/420] user.status gai_sensie (eligible so far: 60)
+[2026-12-20T16:38:05+00:00] [38/420] user.rating gai_sensie
+[2026-12-20T16:38:07+00:00] [39/420] user.status shiv.mehra1729 (eligible so far: 61)
+[2026-12-20T16:38:10+00:00] [39/420] user.rating shiv.mehra1729
+[2026-12-20T16:38:12+00:00] [41/420] user.status ritonga_jr (eligible so far: 62)
+[2026-12-20T16:38:17+00:00] [41/420] user.rating ritonga_jr
+[2026-12-20T16:38:19+00:00] [42/420] user.status IPgood (eligible so far: 63)
+[2026-12-20T16:38:21+00:00] [42/420] user.rating IPgood
+[2026-12-20T16:38:24+00:00] [43/420] user.status suriyaraman1502 (eligible so far: 64)
+[2026-12-20T16:38:26+00:00] [43/420] user.rating suriyaraman1502
+[2026-12-20T16:38:29+00:00] [44/420] user.status ibrakhim2906 (eligible so far: 65)
+[2026-12-20T16:38:33+00:00] [44/420] user.rating ibrakhim2906
+[2026-12-20T16:38:36+00:00] [45/420] user.status ZosT_AbutaleB (eligible so far: 66)
+[2026-12-20T16:38:38+00:00] [45/420] user.rating ZosT_AbutaleB
+[2026-12-20T16:38:40+00:00] [46/420] user.status VivekKatakam (eligible so far: 67)
+[2026-12-20T16:38:45+00:00] [46/420] user.rating VivekKatakam
+[2026-12-20T16:38:48+00:00] [47/420] user.status Victor_da_one_and_only1 (eligible so far: 68)
+[2026-12-20T16:38:50+00:00] [47/420] user.rating Victor_da_one_and_only1
+[2026-12-20T16:38:52+00:00] [48/420] user.status Rohit_Adhikari (eligible so far: 69)
+[2026-12-20T16:38:57+00:00] [48/420] user.rating Rohit_Adhikari
+[2026-12-20T16:39:00+00:00] Progress: 70/300 eligible users, ineligible=7
+[2026-12-20T16:39:00+00:00] [49/420] user.status phonzee (eligible so far: 70)
+[2026-12-20T16:39:04+00:00] [49/420] user.rating phonzee
+[2026-12-20T16:39:07+00:00] [50/420] user.status Lavangam (eligible so far: 71)
+[2026-12-20T16:39:12+00:00] [50/420] user.rating Lavangam
+[2026-12-20T16:39:14+00:00] [51/420] user.status Sif_pl_At_y_plus (eligible so far: 72)
+[2026-12-20T16:39:19+00:00] [51/420] user.rating Sif_pl_At_y_plus
+[2026-12-20T16:39:21+00:00] [52/420] user.status jelly_fish_non (eligible so far: 73)
+[2026-12-20T16:39:24+00:00] [52/420] user.rating jelly_fish_non
+[2026-12-20T16:39:26+00:00] [53/420] user.status includewyk (eligible so far: 74)
+[2026-12-20T16:39:28+00:00] [53/420] user.rating includewyk
+[2026-12-20T16:39:31+00:00] [54/420] user.status BlursedGod (eligible so far: 75)
+[2026-12-20T16:39:33+00:00]   -> BlursedGod skipped: fewer than 20 valid submissions
+[2026-12-20T16:39:33+00:00] [55/420] user.status sumit11006 (eligible so far: 75)
+[2026-12-20T16:39:38+00:00] [55/420] user.rating sumit11006
+[2026-12-20T16:39:40+00:00] [56/420] user.status Anujk99 (eligible so far: 76)
+[2026-12-20T16:39:43+00:00] [56/420] user.rating Anujk99
+[2026-12-20T16:39:45+00:00] [57/420] user.status zzh1122 (eligible so far: 77)
+[2026-12-20T16:39:48+00:00] [57/420] user.rating zzh1122
+[2026-12-20T16:39:50+00:00] [58/420] user.status Ahmed_ekram (eligible so far: 78)
+[2026-12-20T16:39:52+00:00] [58/420] user.rating Ahmed_ekram
+[2026-12-20T16:39:55+00:00] [59/420] user.status ashutosh2067 (eligible so far: 79)
+[2026-12-20T16:39:57+00:00] [59/420] user.rating ashutosh2067
+[2026-12-20T16:39:59+00:00] [60/420] user.status lokeshchowdary. (eligible so far: 80)
+[2026-12-20T16:40:02+00:00]   -> lokeshchowdary. skipped: fewer than 20 valid submissions
+[2026-12-20T16:40:02+00:00] [61/420] user.status alakh_1810 (eligible so far: 80)
+[2026-12-20T16:40:06+00:00] [61/420] user.rating alakh_1810
+[2026-12-20T16:40:09+00:00] Progress: 81/300 eligible users, ineligible=9
+[2026-12-20T16:40:09+00:00] [62/420] user.status sushmitha29 (eligible so far: 81)
+[2026-12-20T16:40:11+00:00]   -> sushmitha29 skipped: fewer than 20 valid submissions
+[2026-12-20T16:40:11+00:00] [64/420] user.status Shahid_Patel (eligible so far: 81)
+[2026-12-20T16:40:13+00:00] [64/420] user.rating Shahid_Patel
+[2026-12-20T16:40:16+00:00] [65/420] user.status ehrmantraut.exe (eligible so far: 82)
+[2026-12-20T16:40:18+00:00] [65/420] user.rating ehrmantraut.exe
+[2026-12-20T16:40:21+00:00] [66/420] user.status zl1341 (eligible so far: 83)
+[2026-12-20T16:40:23+00:00] [66/420] user.rating zl1341
+[2026-12-20T16:40:26+00:00] [67/420] user.status bitmax_0724 (eligible so far: 84)
+[2026-12-20T16:40:30+00:00] [67/420] user.rating bitmax_0724
+[2026-12-20T16:40:33+00:00] [68/420] user.status Garjorithm (eligible so far: 85)
+[2026-12-20T16:40:37+00:00] [68/420] user.rating Garjorithm
+[2026-12-20T16:40:40+00:00] [69/420] user.status AsmitaAvadhootMhetre (eligible so far: 86)
+[2026-12-20T16:40:42+00:00]   -> AsmitaAvadhootMhetre skipped: fewer than 20 valid submissions
+[2026-12-20T16:40:42+00:00] [70/420] user.status kanikaa30_ (eligible so far: 86)
+[2026-12-20T16:40:45+00:00]   -> kanikaa30_ skipped: fewer than 20 valid submissions
+[2026-12-20T16:40:45+00:00] [71/420] user.status AeeE5x (eligible so far: 86)
+[2026-12-20T16:40:49+00:00] [71/420] user.rating AeeE5x
+[2026-12-20T16:40:52+00:00] [72/420] user.status PARAS17255 (eligible so far: 87)
+[2026-12-20T16:40:56+00:00] [72/420] user.rating PARAS17255
+[2026-12-20T16:40:59+00:00] [73/420] user.status NikshithareddyV (eligible so far: 88)
+[2026-12-20T16:41:04+00:00] [73/420] user.rating NikshithareddyV
+[2026-12-20T16:41:06+00:00] [74/420] user.status Z1Z0U (eligible so far: 89)
+[2026-12-20T16:41:09+00:00] [74/420] user.rating Z1Z0U
+[2026-12-20T16:41:12+00:00] Progress: 90/300 eligible users, ineligible=12
+[2026-12-20T16:41:12+00:00] [75/420] user.status igoroogle (eligible so far: 90)
+[2026-12-20T16:41:16+00:00] [75/420] user.rating igoroogle
+[2026-12-20T16:41:19+00:00] [76/420] user.status Drippyy (eligible so far: 91)
+[2026-12-20T16:41:24+00:00] [76/420] user.rating Drippyy
+[2026-12-20T16:41:26+00:00] [77/420] user.status jeevi_25 (eligible so far: 92)
+[2026-12-20T16:41:28+00:00] [77/420] user.rating jeevi_25
+[2026-12-20T16:41:31+00:00] [78/420] user.status TEJAS_KUMAR_18 (eligible so far: 93)
+[2026-12-20T16:41:33+00:00] [78/420] user.rating TEJAS_KUMAR_18
+[2026-12-20T16:41:36+00:00] [79/420] user.status fluf_Mouse (eligible so far: 94)
+[2026-12-20T16:41:40+00:00] [79/420] user.rating fluf_Mouse
+[2026-12-20T16:41:43+00:00] [80/420] user.status liujqzhangsy1640 (eligible so far: 95)
+[2026-12-20T16:41:45+00:00]   -> liujqzhangsy1640 skipped: fewer than 20 valid submissions
+[2026-12-20T16:41:45+00:00] [81/420] user.status seawaterfilter (eligible so far: 95)
+[2026-12-20T16:41:47+00:00] [81/420] user.rating seawaterfilter
+[2026-12-20T16:41:50+00:00] [82/420] user.status hitchcock2 (eligible so far: 96)
+[2026-12-20T16:41:55+00:00] [82/420] user.rating hitchcock2
+[2026-12-20T16:41:57+00:00] [83/420] user.status kkrishgudhka23 (eligible so far: 97)
+[2026-12-20T16:42:00+00:00] [83/420] user.rating kkrishgudhka23
+[2026-12-20T16:42:02+00:00] [85/420] user.status GIRISH12389 (eligible so far: 98)
+[2026-12-20T16:42:04+00:00] [85/420] user.rating GIRISH12389
+[2026-12-20T16:42:07+00:00] [86/420] user.status Animesh265 (eligible so far: 99)
+[2026-12-20T16:42:09+00:00] [86/420] user.rating Animesh265
+[2026-12-20T16:42:12+00:00] Progress: 100/300 eligible users, ineligible=13
+[2026-12-20T16:42:12+00:00] [87/420] user.status Pothos (eligible so far: 100)
+[2026-12-20T16:42:14+00:00]   -> Pothos skipped: fewer than 20 valid submissions
+[2026-12-20T16:42:14+00:00] [88/420] user.status shivadhar (eligible so far: 100)
+[2026-12-20T16:42:16+00:00] [88/420] user.rating shivadhar
+[2026-12-20T16:42:19+00:00] [89/420] user.status qqxue (eligible so far: 101)
+[2026-12-20T16:42:23+00:00] [89/420] user.rating qqxue
+[2026-12-20T16:42:26+00:00] [90/420] user.status mocnygaz414 (eligible so far: 102)
+[2026-12-20T16:42:28+00:00] [90/420] user.rating mocnygaz414
+[2026-12-20T16:42:31+00:00] [91/420] user.status ShadowMan18 (eligible so far: 103)
+[2026-12-20T16:42:33+00:00] [91/420] user.rating ShadowMan18
+[2026-12-20T16:42:35+00:00] [92/420] user.status ..AASHRI.. (eligible so far: 104)
+[2026-12-20T16:42:38+00:00] ERROR while fetching ..AASHRI..: [Errno 2] No such file or directory: 'D:\\Workspace\\Assignment\\SWE402-DM\\data\\raw\\codeforces\\users\\..AASHRI..\\status.json.tmp'
+[2026-12-20T16:42:43+00:00] [93/420] user.status Iiim_saraw (eligible so far: 104)
+[2026-12-20T16:42:45+00:00] [93/420] user.rating Iiim_saraw
+[2026-12-20T16:42:48+00:00] [94/420] user.status xiaojienengwennengwu (eligible so far: 105)
+[2026-12-20T16:42:50+00:00] [94/420] user.rating xiaojienengwennengwu
+[2026-12-20T16:42:53+00:00] [95/420] user.status hyperfractal (eligible so far: 106)
+[2026-12-20T16:42:57+00:00] [95/420] user.rating hyperfractal
+[2026-12-20T16:43:00+00:00] [96/420] user.status manasareddy_24 (eligible so far: 107)
+[2026-12-20T16:43:02+00:00] [96/420] user.rating manasareddy_24
+[2026-12-20T16:43:04+00:00] [97/420] user.status UTKARSH245 (eligible so far: 108)
+[2026-12-20T16:43:07+00:00] [97/420] user.rating UTKARSH245
+[2026-12-20T16:43:09+00:00] [98/420] user.status ObsidianCry (eligible so far: 109)
+[2026-12-20T16:43:11+00:00] [98/420] user.rating ObsidianCry
+[2026-12-20T16:43:14+00:00] Progress: 110/300 eligible users, ineligible=14
+[2026-12-20T16:43:14+00:00] [99/420] user.status nvganeshreddy (eligible so far: 110)
+[2026-12-20T16:43:16+00:00] [99/420] user.rating nvganeshreddy
+[2026-12-20T16:43:19+00:00] [100/420] user.status Morii29 (eligible so far: 111)
+[2026-12-20T16:43:24+00:00] [100/420] user.rating Morii29
+[2026-12-20T16:43:26+00:00] [101/420] user.status xc3x (eligible so far: 112)
+[2026-12-20T16:43:31+00:00] [101/420] user.rating xc3x
+[2026-12-20T16:43:33+00:00] [102/420] user.status RainRecall (eligible so far: 113)
+[2026-12-20T16:43:38+00:00] [102/420] user.rating RainRecall
+[2026-12-20T16:43:41+00:00] [103/420] user.status Al-Amin_22 (eligible so far: 114)
+[2026-12-20T16:43:43+00:00] [103/420] user.rating Al-Amin_22
+[2026-12-20T16:43:46+00:00] [104/420] user.status ashutoshporwal16 (eligible so far: 115)
+[2026-12-20T16:43:50+00:00] [104/420] user.rating ashutoshporwal16
+[2026-12-20T16:43:53+00:00] [105/420] user.status Ishtiak_Suhan (eligible so far: 116)
+[2026-12-20T16:43:55+00:00] [105/420] user.rating Ishtiak_Suhan
+[2026-12-20T16:43:57+00:00] [106/420] user.status SHANBO (eligible so far: 117)
+[2026-12-20T16:44:02+00:00] [106/420] user.rating SHANBO
+[2026-12-20T16:44:05+00:00] [107/420] user.status frectrium (eligible so far: 118)
+[2026-12-20T16:44:10+00:00] [107/420] user.rating frectrium
+[2026-12-20T16:44:12+00:00] [108/420] user.status shantnu_sharma1107 (eligible so far: 119)
+[2026-12-20T16:44:14+00:00] [108/420] user.rating shantnu_sharma1107
+[2026-12-20T16:44:17+00:00] Progress: 120/300 eligible users, ineligible=14
+[2026-12-20T16:44:17+00:00] [109/420] user.status HiILoveProgramming (eligible so far: 120)
+[2026-12-20T16:44:19+00:00] [109/420] user.rating HiILoveProgramming
+[2026-12-20T16:44:22+00:00] [110/420] user.status arun22072004 (eligible so far: 121)
+[2026-12-20T16:44:26+00:00] [110/420] user.rating arun22072004
+[2026-12-20T16:44:29+00:00] [111/420] user.status fabriciomendoza (eligible so far: 122)
+[2026-12-20T16:44:31+00:00] [111/420] user.rating fabriciomendoza
+[2026-12-20T16:44:33+00:00] [112/420] user.status Pra_v_n (eligible so far: 123)
+[2026-12-20T16:44:36+00:00]   -> Pra_v_n skipped: fewer than 20 valid submissions
+[2026-12-20T16:44:36+00:00] [113/420] user.status DarkDS (eligible so far: 123)
+[2026-12-20T16:44:38+00:00] [113/420] user.rating DarkDS
+[2026-12-20T16:44:41+00:00] [114/420] user.status Amortized (eligible so far: 124)
+[2026-12-20T16:44:45+00:00] [114/420] user.rating Amortized
+[2026-12-20T16:44:48+00:00] [115/420] user.status guardian2309 (eligible so far: 125)
+[2026-12-20T16:44:52+00:00] [115/420] user.rating guardian2309
+[2026-12-20T16:44:55+00:00] [116/420] user.status DeeGeeDow (eligible so far: 126)
+[2026-12-20T16:45:00+00:00] [116/420] user.rating DeeGeeDow
+[2026-12-20T16:45:02+00:00] [117/420] user.status 324reewfrew3e44 (eligible so far: 127)
+[2026-12-20T16:45:07+00:00] [117/420] user.rating 324reewfrew3e44
+[2026-12-20T16:45:10+00:00] [118/420] user.status 24211a05am (eligible so far: 128)
+[2026-12-20T16:45:12+00:00]   -> 24211a05am skipped: fewer than 20 valid submissions
+[2026-12-20T16:45:12+00:00] [119/420] user.status Calatre (eligible so far: 128)
+[2026-12-20T16:45:17+00:00] [119/420] user.rating Calatre
+[2026-12-20T16:45:19+00:00] Progress: 129/300 eligible users, ineligible=16
+[2026-12-20T16:45:19+00:00] [120/420] user.status sw2022 (eligible so far: 129)
+[2026-12-20T16:45:24+00:00] [120/420] user.rating sw2022
+[2026-12-20T16:45:27+00:00] [121/420] user.status Shadowszz (eligible so far: 130)
+[2026-12-20T16:45:31+00:00] [121/420] user.rating Shadowszz
+[2026-12-20T16:45:34+00:00] [122/420] user.status Mk_anJUN3 (eligible so far: 131)
+[2026-12-20T16:45:39+00:00] [122/420] user.rating Mk_anJUN3
+[2026-12-20T16:45:41+00:00] [123/420] user.status nayakekta105 (eligible so far: 132)
+[2026-12-20T16:45:43+00:00]   -> nayakekta105 skipped: fewer than 20 valid submissions
+[2026-12-20T16:45:43+00:00] [124/420] user.status daffergon (eligible so far: 132)
+[2026-12-20T16:45:46+00:00] [124/420] user.rating daffergon
+[2026-12-20T16:45:48+00:00] [125/420] user.status raghavagarwal_c2 (eligible so far: 133)
+[2026-12-20T16:45:53+00:00] [125/420] user.rating raghavagarwal_c2
+[2026-12-20T16:45:55+00:00] [126/420] user.status jaskaransingh.1 (eligible so far: 134)
+[2026-12-20T16:45:58+00:00] [126/420] user.rating jaskaransingh.1
+[2026-12-20T16:46:00+00:00] [127/420] user.status H4rRy_ (eligible so far: 135)
+[2026-12-20T16:46:02+00:00] [127/420] user.rating H4rRy_
+[2026-12-20T16:46:05+00:00] [129/420] user.status Hansikac1 (eligible so far: 136)
+[2026-12-20T16:46:07+00:00] [129/420] user.rating Hansikac1
+[2026-12-20T16:46:09+00:00] [130/420] user.status spears0fgungnir (eligible so far: 137)
+[2026-12-20T16:46:14+00:00] [130/420] user.rating spears0fgungnir
+[2026-12-20T16:46:16+00:00] [131/420] user.status Ferume (eligible so far: 138)
+[2026-12-20T16:46:22+00:00] [131/420] user.rating Ferume
+[2026-12-20T16:46:25+00:00] Progress: 139/300 eligible users, ineligible=17
+[2026-12-20T16:46:25+00:00] [132/420] user.status abhinavsharma9773 (eligible so far: 139)
+[2026-12-20T16:46:27+00:00] [132/420] user.rating abhinavsharma9773
+[2026-12-20T16:46:29+00:00] [133/420] user.status henrynitesh789 (eligible so far: 140)
+[2026-12-20T16:46:32+00:00] [133/420] user.rating henrynitesh789
+[2026-12-20T16:46:34+00:00] [134/420] user.status cqbzzkr (eligible so far: 141)
+[2026-12-20T16:46:39+00:00] [134/420] user.rating cqbzzkr
+[2026-12-20T16:46:41+00:00] [135/420] user.status nurnahar_12345 (eligible so far: 142)
+[2026-12-20T16:46:44+00:00]   -> nurnahar_12345 skipped: fewer than 20 valid submissions
+[2026-12-20T16:46:44+00:00] [136/420] user.status Anurag_Sheoran_001 (eligible so far: 142)
+[2026-12-20T16:46:46+00:00] [136/420] user.rating Anurag_Sheoran_001
+[2026-12-20T16:46:48+00:00] [137/420] user.status kurobyte (eligible so far: 143)
+[2026-12-20T16:46:51+00:00]   -> kurobyte skipped: fewer than 20 valid submissions
+[2026-12-20T16:46:51+00:00] [138/420] user.status mayankthesharma_2007 (eligible so far: 143)
+[2026-12-20T16:46:53+00:00] [138/420] user.rating mayankthesharma_2007
+[2026-12-20T16:46:55+00:00] [139/420] user.status darkphoenix2208 (eligible so far: 144)
+[2026-12-20T16:47:01+00:00] [139/420] user.rating darkphoenix2208
+[2026-12-20T16:47:03+00:00] [140/420] user.status ayu__ss (eligible so far: 145)
+[2026-12-20T16:47:06+00:00] [140/420] user.rating ayu__ss
+[2026-12-20T16:47:08+00:00] [141/420] user.status Offi_On (eligible so far: 146)
+[2026-12-20T16:47:13+00:00] [141/420] user.rating Offi_On
+[2026-12-20T16:47:15+00:00] [142/420] user.status chino273 (eligible so far: 147)
+[2026-12-20T16:47:20+00:00] [142/420] user.rating chino273
+[2026-12-20T16:47:22+00:00] [143/420] user.status uranaitnazarov (eligible so far: 148)
+[2026-12-20T16:47:27+00:00] [143/420] user.rating uranaitnazarov
+[2026-12-20T16:47:29+00:00] Progress: 149/300 eligible users, ineligible=19
+[2026-12-20T16:47:29+00:00] [144/420] user.status qu4rkn3t (eligible so far: 149)
+[2026-12-20T16:47:34+00:00] [144/420] user.rating qu4rkn3t
+[2026-12-20T16:47:37+00:00] [145/420] user.status unknown_b (eligible so far: 150)
+[2026-12-20T16:47:41+00:00] [145/420] user.rating unknown_b
+[2026-12-20T16:47:44+00:00] [146/420] user.status om_sharma_ (eligible so far: 151)
+[2026-12-20T16:47:48+00:00] [146/420] user.rating om_sharma_
+[2026-12-20T16:47:51+00:00] [147/420] user.status We_are_Hollywood_undead (eligible so far: 152)
+[2026-12-20T16:47:53+00:00]   -> We_are_Hollywood_undead skipped: fewer than 20 valid submissions
+[2026-12-20T16:47:53+00:00] [149/420] user.status Akshat_cp (eligible so far: 152)
+[2026-12-20T16:47:58+00:00] [149/420] user.rating Akshat_cp
+[2026-12-20T16:48:00+00:00] [150/420] user.status whjjswhj (eligible so far: 153)
+[2026-12-20T16:48:05+00:00] [150/420] user.rating whjjswhj
+[2026-12-20T16:48:08+00:00] [151/420] user.status Skywalker812 (eligible so far: 154)
+[2026-12-20T16:48:12+00:00] [151/420] user.rating Skywalker812
+[2026-12-20T16:48:14+00:00] [152/420] user.status ivan_demchuk_1 (eligible so far: 155)
+[2026-12-20T16:48:19+00:00] [152/420] user.rating ivan_demchuk_1
+[2026-12-20T16:48:22+00:00] [153/420] user.status dhruv1343 (eligible so far: 156)
+[2026-12-20T16:48:27+00:00] [153/420] user.rating dhruv1343
+[2026-12-20T16:48:29+00:00] [154/420] user.status 7.110.1 (eligible so far: 157)
+[2026-12-20T16:48:32+00:00] [154/420] user.rating 7.110.1
+[2026-12-20T16:48:34+00:00] Progress: 158/300 eligible users, ineligible=20
+[2026-12-20T16:48:34+00:00] [155/420] user.status Satyam-Sagar- (eligible so far: 158)
+[2026-12-20T16:48:39+00:00] [155/420] user.rating Satyam-Sagar-
+[2026-12-20T16:48:41+00:00] [156/420] user.status vaibhavisNo_one (eligible so far: 159)
+[2026-12-20T16:48:46+00:00] [156/420] user.rating vaibhavisNo_one
+[2026-12-20T16:48:48+00:00] [157/420] user.status charyabhinay6 (eligible so far: 160)
+[2026-12-20T16:48:50+00:00]   -> charyabhinay6 skipped: fewer than 20 valid submissions
+[2026-12-20T16:48:50+00:00] [158/420] user.status syrtin (eligible so far: 160)
+[2026-12-20T16:48:56+00:00] [158/420] user.rating syrtin
+[2026-12-20T16:48:58+00:00] [159/420] user.status nzK (eligible so far: 161)
+[2026-12-20T16:49:01+00:00] [159/420] user.rating nzK
+[2026-12-20T16:49:03+00:00] [160/420] user.status Harshit_Singh_ (eligible so far: 162)
+[2026-12-20T16:49:05+00:00]   -> Harshit_Singh_ skipped: fewer than 20 valid submissions
+[2026-12-20T16:49:05+00:00] [161/420] user.status manypanda (eligible so far: 162)
+[2026-12-20T16:49:08+00:00] [161/420] user.rating manypanda
+[2026-12-20T16:49:10+00:00] [162/420] user.status SokaZando (eligible so far: 163)
+[2026-12-20T16:49:12+00:00] [162/420] user.rating SokaZando
+[2026-12-20T16:49:15+00:00] [163/420] user.status amintahagolmohammadi (eligible so far: 164)
+[2026-12-20T16:49:20+00:00] [163/420] user.rating amintahagolmohammadi
+[2026-12-20T16:49:22+00:00] [164/420] user.status RicePie (eligible so far: 165)
+[2026-12-20T16:49:24+00:00] [164/420] user.rating RicePie
+[2026-12-20T16:49:27+00:00] [165/420] user.status aurora_veil (eligible so far: 166)
+[2026-12-20T16:49:29+00:00] [165/420] user.rating aurora_veil
+[2026-12-20T16:49:31+00:00] [166/420] user.status ankur_27 (eligible so far: 167)
+[2026-12-20T16:49:37+00:00] [166/420] user.rating ankur_27
+[2026-12-20T16:49:39+00:00] Progress: 168/300 eligible users, ineligible=22
+[2026-12-20T16:49:39+00:00] [167/420] user.status chitawan_th (eligible so far: 168)
+[2026-12-20T16:49:41+00:00] [167/420] user.rating chitawan_th
+[2026-12-20T16:49:44+00:00] [168/420] user.status Ragib100 (eligible so far: 169)
+[2026-12-20T16:49:49+00:00] [168/420] user.rating Ragib100
+[2026-12-20T16:49:51+00:00] [169/420] user.status qijiu3011 (eligible so far: 170)
+[2026-12-20T16:49:56+00:00] [169/420] user.rating qijiu3011
+[2026-12-20T16:49:58+00:00] [170/420] user.status ee25b098 (eligible so far: 171)
+[2026-12-20T16:50:00+00:00]   -> ee25b098 skipped: fewer than 20 valid submissions
+[2026-12-20T16:50:00+00:00] [171/420] user.status MAS_1 (eligible so far: 171)
+[2026-12-20T16:50:03+00:00] [171/420] user.rating MAS_1
+[2026-12-20T16:50:05+00:00] [172/420] user.status AminAhmed (eligible so far: 172)
+[2026-12-20T16:50:10+00:00] [172/420] user.rating AminAhmed
+[2026-12-20T16:50:12+00:00] [173/420] user.status taiebihiba (eligible so far: 173)
+[2026-12-20T16:50:15+00:00] [173/420] user.rating taiebihiba
+[2026-12-20T16:50:17+00:00] [174/420] user.status morning10 (eligible so far: 174)
+[2026-12-20T16:50:19+00:00] [174/420] user.rating morning10
+[2026-12-20T16:50:22+00:00] [175/420] user.status Butan07 (eligible so far: 175)
+[2026-12-20T16:50:27+00:00] [175/420] user.rating Butan07
+[2026-12-20T16:50:29+00:00] [177/420] user.status starlight16 (eligible so far: 176)
+[2026-12-20T16:50:34+00:00] [177/420] user.rating starlight16
+[2026-12-20T16:50:36+00:00] [178/420] user.status Aseyed (eligible so far: 177)
+[2026-12-20T16:50:41+00:00] [178/420] user.rating Aseyed
+[2026-12-20T16:50:43+00:00] Progress: 178/300 eligible users, ineligible=23
+[2026-12-20T16:50:43+00:00] [179/420] user.status balji (eligible so far: 178)
+[2026-12-20T16:50:46+00:00] [179/420] user.rating balji
+[2026-12-20T16:50:48+00:00] [180/420] user.status masroor2008 (eligible so far: 179)
+[2026-12-20T16:50:50+00:00] [180/420] user.rating masroor2008
+[2026-12-20T16:50:53+00:00] [181/420] user.status prat_cf (eligible so far: 180)
+[2026-12-20T16:50:57+00:00] [181/420] user.rating prat_cf
+[2026-12-20T16:51:00+00:00] [182/420] user.status ziad47 (eligible so far: 181)
+[2026-12-20T16:51:02+00:00] [182/420] user.rating ziad47
+[2026-12-20T16:51:05+00:00] [183/420] user.status GotuZeno (eligible so far: 182)
+[2026-12-20T16:51:07+00:00] [183/420] user.rating GotuZeno
+[2026-12-20T16:51:09+00:00] [184/420] user.status mathi.m (eligible so far: 183)
+[2026-12-20T16:51:12+00:00]   -> mathi.m skipped: fewer than 20 valid submissions
+[2026-12-20T16:51:12+00:00] [185/420] user.status ishitajain09 (eligible so far: 183)
+[2026-12-20T16:51:14+00:00]   -> ishitajain09 skipped: fewer than 20 valid submissions
+[2026-12-20T16:51:14+00:00] [186/420] user.status Programmer_2010 (eligible so far: 183)
+[2026-12-20T16:51:19+00:00] [186/420] user.rating Programmer_2010
+[2026-12-20T16:51:21+00:00] [187/420] user.status i_want_gm_uwu (eligible so far: 184)
+[2026-12-20T16:51:26+00:00] [187/420] user.rating i_want_gm_uwu
+[2026-12-20T16:51:28+00:00] [188/420] user.status fengsq. (eligible so far: 185)
+[2026-12-20T16:51:33+00:00] [188/420] user.rating fengsq.
+[2026-12-20T16:51:35+00:00] [189/420] user.status arzan (eligible so far: 186)
+[2026-12-20T16:51:38+00:00] [189/420] user.rating arzan
+[2026-12-20T16:51:40+00:00] [190/420] user.status amritaren6192 (eligible so far: 187)
+[2026-12-20T16:51:45+00:00] [190/420] user.rating amritaren6192
+[2026-12-20T16:51:47+00:00] Progress: 188/300 eligible users, ineligible=25
+[2026-12-20T16:51:47+00:00] [191/420] user.status OOPs8 (eligible so far: 188)
+[2026-12-20T16:51:50+00:00]   -> OOPs8 skipped: fewer than 20 valid submissions
+[2026-12-20T16:51:50+00:00] [192/420] user.status dmitriyqqqy (eligible so far: 188)
+[2026-12-20T16:51:52+00:00]   -> dmitriyqqqy skipped: fewer than 20 valid submissions
+[2026-12-20T16:51:52+00:00] [193/420] user.status selvasudar282 (eligible so far: 188)
+[2026-12-20T16:51:54+00:00]   -> selvasudar282 skipped: fewer than 20 valid submissions
+[2026-12-20T16:51:54+00:00] [194/420] user.status kolay75 (eligible so far: 188)
+[2026-12-20T16:51:57+00:00]   -> kolay75 skipped: fewer than 20 valid submissions
+[2026-12-20T16:51:57+00:00] [195/420] user.status WizBugDetected (eligible so far: 188)
+[2026-12-20T16:51:59+00:00]   -> WizBugDetected skipped: fewer than 20 valid submissions
+[2026-12-20T16:51:59+00:00] [197/420] user.status Sedkashfi (eligible so far: 188)
+[2026-12-20T16:52:04+00:00] [197/420] user.rating Sedkashfi
+[2026-12-20T16:52:06+00:00] [198/420] user.status HarshRaj8059 (eligible so far: 189)
+[2026-12-20T16:52:09+00:00] [198/420] user.rating HarshRaj8059
+[2026-12-20T16:52:11+00:00] [199/420] user.status aryank.xeno (eligible so far: 190)
+[2026-12-20T16:52:13+00:00] [199/420] user.rating aryank.xeno
+[2026-12-20T16:52:16+00:00] [200/420] user.status bao_01 (eligible so far: 191)
+[2026-12-20T16:52:18+00:00]   -> bao_01 skipped: fewer than 20 valid submissions
+[2026-12-20T16:52:18+00:00] [201/420] user.status amamiya_hana (eligible so far: 191)
+[2026-12-20T16:52:23+00:00] [201/420] user.rating amamiya_hana
+[2026-12-20T16:52:25+00:00] [202/420] user.status stilllukewarm (eligible so far: 192)
+[2026-12-20T16:52:30+00:00] [202/420] user.rating stilllukewarm
+[2026-12-20T16:52:33+00:00] [203/420] user.status phsads (eligible so far: 193)
+[2026-12-20T16:52:38+00:00] [203/420] user.rating phsads
+[2026-12-20T16:52:40+00:00] [204/420] user.status HeXecutor (eligible so far: 194)
+[2026-12-20T16:52:45+00:00] [204/420] user.rating HeXecutor
+[2026-12-20T16:52:47+00:00] [205/420] user.status biocarry15 (eligible so far: 195)
+[2026-12-20T16:52:52+00:00] [205/420] user.rating biocarry15
+[2026-12-20T16:52:54+00:00] Progress: 196/300 eligible users, ineligible=31
+[2026-12-20T16:52:54+00:00] [206/420] user.status Mohd_Sufiyan_620 (eligible so far: 196)
+[2026-12-20T16:52:57+00:00] [206/420] user.rating Mohd_Sufiyan_620
+[2026-12-20T16:52:59+00:00] [207/420] user.status ozashlok66 (eligible so far: 197)
+[2026-12-20T16:53:04+00:00] [207/420] user.rating ozashlok66
+[2026-12-20T16:53:06+00:00] [208/420] user.status henry6789 (eligible so far: 198)
+[2026-12-20T16:53:08+00:00]   -> henry6789 skipped: fewer than 20 valid submissions
+[2026-12-20T16:53:08+00:00] [209/420] user.status praneetha_2007 (eligible so far: 198)
+[2026-12-20T16:53:11+00:00] [209/420] user.rating praneetha_2007
+[2026-12-20T16:53:13+00:00] [210/420] user.status agrawalhemakshi (eligible so far: 199)
+[2026-12-20T16:53:15+00:00] [210/420] user.rating agrawalhemakshi
+[2026-12-20T16:53:18+00:00] [211/420] user.status Mennamahamed (eligible so far: 200)
+[2026-12-20T16:53:20+00:00] [211/420] user.rating Mennamahamed
+[2026-12-20T16:53:23+00:00] [212/420] user.status Hasinireddy_8807 (eligible so far: 201)
+[2026-12-20T16:53:25+00:00] [212/420] user.rating Hasinireddy_8807
+[2026-12-20T16:53:27+00:00] [213/420] user.status TDH10 (eligible so far: 202)
+[2026-12-20T16:53:33+00:00] [213/420] user.rating TDH10
+[2026-12-20T16:53:35+00:00] [214/420] user.status nishchayjoshi900 (eligible so far: 203)
+[2026-12-20T16:53:40+00:00] [214/420] user.rating nishchayjoshi900
+[2026-12-20T16:53:42+00:00] [215/420] user.status aniket97 (eligible so far: 204)
+[2026-12-20T16:53:44+00:00] [215/420] user.rating aniket97
+[2026-12-20T16:53:47+00:00] [217/420] user.status x004 (eligible so far: 205)
+[2026-12-20T16:53:51+00:00] [217/420] user.rating x004
+[2026-12-20T16:53:54+00:00] [218/420] user.status Vijay_9848 (eligible so far: 206)
+[2026-12-20T16:53:59+00:00] [218/420] user.rating Vijay_9848
+[2026-12-20T16:54:01+00:00] Progress: 207/300 eligible users, ineligible=32
+[2026-12-20T16:54:01+00:00] [219/420] user.status ishakedia4104 (eligible so far: 207)
+[2026-12-20T16:54:06+00:00] [219/420] user.rating ishakedia4104
+[2026-12-20T16:54:08+00:00] [220/420] user.status G_gyan (eligible so far: 208)
+[2026-12-20T16:54:10+00:00] [220/420] user.rating G_gyan
+[2026-12-20T16:54:13+00:00] [221/420] user.status JESHU_247 (eligible so far: 209)
+[2026-12-20T16:54:18+00:00] [221/420] user.rating JESHU_247
+[2026-12-20T16:54:20+00:00] [222/420] user.status vedantd1411 (eligible so far: 210)
+[2026-12-20T16:54:22+00:00]   -> vedantd1411 skipped: fewer than 20 valid submissions
+[2026-12-20T16:54:22+00:00] [223/420] user.status Unfinished_ (eligible so far: 210)
+[2026-12-20T16:54:25+00:00] [223/420] user.rating Unfinished_
+[2026-12-20T16:54:27+00:00] [224/420] user.status lmx_ (eligible so far: 211)
+[2026-12-20T16:54:32+00:00] [224/420] user.rating lmx_
+[2026-12-20T16:54:34+00:00] [225/420] user.status eRRoRshefaul04 (eligible so far: 212)
+[2026-12-20T16:54:39+00:00] [225/420] user.rating eRRoRshefaul04
+[2026-12-20T16:54:41+00:00] [227/420] user.status Athi_07 (eligible so far: 213)
+[2026-12-20T16:54:44+00:00] [227/420] user.rating Athi_07
+[2026-12-20T16:54:46+00:00] [228/420] user.status krrishhzzz (eligible so far: 214)
+[2026-12-20T16:54:51+00:00] [228/420] user.rating krrishhzzz
+[2026-12-20T16:54:53+00:00] [229/420] user.status deepakvish0011 (eligible so far: 215)
+[2026-12-20T16:54:58+00:00] [229/420] user.rating deepakvish0011
+[2026-12-20T16:55:00+00:00] [230/420] user.status Prithvi22 (eligible so far: 216)
+[2026-12-20T16:55:05+00:00] [230/420] user.rating Prithvi22
+[2026-12-20T16:55:07+00:00] Progress: 217/300 eligible users, ineligible=33
+[2026-12-20T16:55:07+00:00] [231/420] user.status Brilliant_mind (eligible so far: 217)
+[2026-12-20T16:55:10+00:00]   -> Brilliant_mind skipped: fewer than 20 valid submissions
+[2026-12-20T16:55:10+00:00] [232/420] user.status mohamed_mosaad49 (eligible so far: 217)
+[2026-12-20T16:55:12+00:00] [232/420] user.rating mohamed_mosaad49
+[2026-12-20T16:55:14+00:00] [233/420] user.status SaiVignesh_2005 (eligible so far: 218)
+[2026-12-20T16:55:19+00:00] [233/420] user.rating SaiVignesh_2005
+[2026-12-20T16:55:22+00:00] [234/420] user.status Hgaf (eligible so far: 219)
+[2026-12-20T16:55:26+00:00] [234/420] user.rating Hgaf
+[2026-12-20T16:55:29+00:00] [235/420] user.status QuantumCom314 (eligible so far: 220)
+[2026-12-20T16:55:31+00:00] [235/420] user.rating QuantumCom314
+[2026-12-20T16:55:33+00:00] [236/420] user.status YAyPranav (eligible so far: 221)
+[2026-12-20T16:55:38+00:00] [236/420] user.rating YAyPranav
+[2026-12-20T16:55:41+00:00] [237/420] user.status hnrqs (eligible so far: 222)
+[2026-12-20T16:55:45+00:00] [237/420] user.rating hnrqs
+[2026-12-20T16:55:48+00:00] [238/420] user.status Vikasthecoder7783 (eligible so far: 223)
+[2026-12-20T16:55:52+00:00] [238/420] user.rating Vikasthecoder7783
+[2026-12-20T16:55:55+00:00] [239/420] user.status BA_NA_NA-1 (eligible so far: 224)
+[2026-12-20T16:55:57+00:00] [239/420] user.rating BA_NA_NA-1
+[2026-12-20T16:55:59+00:00] [240/420] user.status asgrova74 (eligible so far: 225)
+[2026-12-20T16:56:04+00:00] [240/420] user.rating asgrova74
+[2026-12-20T16:56:07+00:00] [242/420] user.status slimy_toes (eligible so far: 226)
+[2026-12-20T16:56:11+00:00] [242/420] user.rating slimy_toes
+[2026-12-20T16:56:14+00:00] Progress: 227/300 eligible users, ineligible=34
+[2026-12-20T16:56:14+00:00] [243/420] user.status Mohd_Ali111 (eligible so far: 227)
+[2026-12-20T16:56:19+00:00] [243/420] user.rating Mohd_Ali111
+[2026-12-20T16:56:21+00:00] [244/420] user.status shengsir (eligible so far: 228)
+[2026-12-20T16:56:26+00:00] [244/420] user.rating shengsir
+[2026-12-20T16:56:28+00:00] [245/420] user.status anika_s40 (eligible so far: 229)
+[2026-12-20T16:56:33+00:00] [245/420] user.rating anika_s40
+[2026-12-20T16:56:35+00:00] [246/420] user.status Shraddha_Reddy_chirra (eligible so far: 230)
+[2026-12-20T16:56:38+00:00] [246/420] user.rating Shraddha_Reddy_chirra
+[2026-12-20T16:56:40+00:00] [247/420] user.status Nasa_Yuzaki (eligible so far: 231)
+[2026-12-20T16:56:45+00:00] [247/420] user.rating Nasa_Yuzaki
+[2026-12-20T16:56:47+00:00] [248/420] user.status I_love_quesonnn (eligible so far: 232)
+[2026-12-20T16:56:52+00:00] [248/420] user.rating I_love_quesonnn
+[2026-12-20T16:56:54+00:00] [249/420] user.status Banana_123Hater (eligible so far: 233)
+[2026-12-20T16:56:57+00:00] [249/420] user.rating Banana_123Hater
+[2026-12-20T16:56:59+00:00] [250/420] user.status Shubham-01 (eligible so far: 234)
+[2026-12-20T16:57:01+00:00] [250/420] user.rating Shubham-01
+[2026-12-20T16:57:04+00:00] [251/420] user.status sresthkh (eligible so far: 235)
+[2026-12-20T16:57:08+00:00] [251/420] user.rating sresthkh
+[2026-12-20T16:57:11+00:00] [252/420] user.status Arthur_zhang_rdfz (eligible so far: 236)
+[2026-12-20T16:57:16+00:00] [252/420] user.rating Arthur_zhang_rdfz
+[2026-12-20T16:57:18+00:00] Progress: 237/300 eligible users, ineligible=34
+[2026-12-20T16:57:18+00:00] [253/420] user.status Suhas-Khatokar (eligible so far: 237)
+[2026-12-20T16:57:20+00:00] [253/420] user.rating Suhas-Khatokar
+[2026-12-20T16:57:23+00:00] [254/420] user.status milindmandal715 (eligible so far: 238)
+[2026-12-20T16:57:25+00:00]   -> milindmandal715 skipped: fewer than 20 valid submissions
+[2026-12-20T16:57:25+00:00] [255/420] user.status Jeevan-7 (eligible so far: 238)
+[2026-12-20T16:57:28+00:00] [255/420] user.rating Jeevan-7
+[2026-12-20T16:57:30+00:00] [256/420] user.status anoanggrek (eligible so far: 239)
+[2026-12-20T16:57:32+00:00]   -> anoanggrek skipped: fewer than 20 valid submissions
+[2026-12-20T16:57:32+00:00] [257/420] user.status Gustave (eligible so far: 239)
+[2026-12-20T16:57:35+00:00] [257/420] user.rating Gustave
+[2026-12-20T16:57:37+00:00] [258/420] user.status askeladd. (eligible so far: 240)
+[2026-12-20T16:57:42+00:00] [258/420] user.rating askeladd.
+[2026-12-20T16:57:44+00:00] [259/420] user.status notyourusualnerd2 (eligible so far: 241)
+[2026-12-20T16:57:47+00:00]   -> notyourusualnerd2 skipped: fewer than 20 valid submissions
+[2026-12-20T16:57:47+00:00] [260/420] user.status soumya_awasthi (eligible so far: 241)
+[2026-12-20T16:57:51+00:00] [260/420] user.rating soumya_awasthi
+[2026-12-20T16:57:54+00:00] [261/420] user.status GandalfTheGay (eligible so far: 242)
+[2026-12-20T16:57:59+00:00] [261/420] user.rating GandalfTheGay
+[2026-12-20T16:58:01+00:00] [262/420] user.status iretrA (eligible so far: 243)
+[2026-12-20T16:58:04+00:00] [262/420] user.rating iretrA
+[2026-12-20T16:58:06+00:00] [263/420] user.status hacker_ishant (eligible so far: 244)
+[2026-12-20T16:58:08+00:00] [263/420] user.rating hacker_ishant
+[2026-12-20T16:58:11+00:00] [264/420] user.status V4lt (eligible so far: 245)
+[2026-12-20T16:58:13+00:00] [264/420] user.rating V4lt
+[2026-12-20T16:58:16+00:00] [266/420] user.status Shash_ynwa (eligible so far: 246)
+[2026-12-20T16:58:20+00:00] [266/420] user.rating Shash_ynwa
+[2026-12-20T16:58:23+00:00] Progress: 247/300 eligible users, ineligible=37
+[2026-12-20T16:58:23+00:00] [268/420] user.status RK.D.Kaarunya (eligible so far: 247)
+[2026-12-20T16:58:28+00:00] [268/420] user.rating RK.D.Kaarunya
+[2026-12-20T16:58:30+00:00] [269/420] user.status Yrysbek123 (eligible so far: 248)
+[2026-12-20T16:58:36+00:00] [269/420] user.rating Yrysbek123
+[2026-12-20T16:58:38+00:00] [270/420] user.status Sathish_dharma2009 (eligible so far: 249)
+[2026-12-20T16:58:41+00:00]   -> Sathish_dharma2009 skipped: fewer than 20 valid submissions
+[2026-12-20T16:58:41+00:00] [272/420] user.status Amansur2012 (eligible so far: 249)
+[2026-12-20T16:58:43+00:00] [272/420] user.rating Amansur2012
+[2026-12-20T16:58:45+00:00] [273/420] user.status Reem_3ssam (eligible so far: 250)
+[2026-12-20T16:58:50+00:00] [273/420] user.rating Reem_3ssam
+[2026-12-20T16:58:52+00:00] [274/420] user.status linamarcela2902 (eligible so far: 251)
+[2026-12-20T16:58:55+00:00] [274/420] user.rating linamarcela2902
+[2026-12-20T16:58:58+00:00] [275/420] user.status E-Mohannad (eligible so far: 252)
+[2026-12-20T16:59:02+00:00] [275/420] user.rating E-Mohannad
+[2026-12-20T16:59:04+00:00] [276/420] user.status Sahana_ramidi (eligible so far: 253)
+[2026-12-20T16:59:07+00:00]   -> Sahana_ramidi skipped: fewer than 20 valid submissions
+[2026-12-20T16:59:07+00:00] [278/420] user.status Kurumi961 (eligible so far: 253)
+[2026-12-20T16:59:11+00:00] [278/420] user.rating Kurumi961
+[2026-12-20T16:59:14+00:00] [279/420] user.status LBN_ (eligible so far: 254)
+[2026-12-20T16:59:18+00:00] [279/420] user.rating LBN_
+[2026-12-20T16:59:21+00:00] [281/420] user.status ske_bob (eligible so far: 255)
+[2026-12-20T16:59:23+00:00]   -> ske_bob skipped: fewer than 20 valid submissions
+[2026-12-20T16:59:23+00:00] [282/420] user.status altermonk (eligible so far: 255)
+[2026-12-20T16:59:28+00:00] [282/420] user.rating altermonk
+[2026-12-20T16:59:30+00:00] Progress: 256/300 eligible users, ineligible=40
+[2026-12-20T16:59:30+00:00] [283/420] user.status successesor (eligible so far: 256)
+[2026-12-20T16:59:33+00:00]   -> successesor skipped: fewer than 20 valid submissions
+[2026-12-20T16:59:33+00:00] [284/420] user.status Pritam03 (eligible so far: 256)
+[2026-12-20T16:59:35+00:00] [284/420] user.rating Pritam03
+[2026-12-20T16:59:37+00:00] [285/420] user.status Saurav_043 (eligible so far: 257)
+[2026-12-20T16:59:40+00:00]   -> Saurav_043 skipped: fewer than 20 valid submissions
+[2026-12-20T16:59:40+00:00] [286/420] user.status Dynamight7777777 (eligible so far: 257)
+[2026-12-20T16:59:44+00:00] [286/420] user.rating Dynamight7777777
+[2026-12-20T16:59:47+00:00] [287/420] user.status zgta (eligible so far: 258)
+[2026-12-20T16:59:49+00:00] [287/420] user.rating zgta
+[2026-12-20T16:59:52+00:00] [288/420] user.status lui_152 (eligible so far: 259)
+[2026-12-20T16:59:54+00:00] [288/420] user.rating lui_152
+[2026-12-20T16:59:56+00:00] [289/420] user.status darshieljain (eligible so far: 260)
+[2026-12-20T16:59:59+00:00] [289/420] user.rating darshieljain
+[2026-12-20T17:00:01+00:00] [290/420] user.status ngthanhhung2902 (eligible so far: 261)
+[2026-12-20T17:00:04+00:00]   -> ngthanhhung2902 skipped: fewer than 20 valid submissions
+[2026-12-20T17:00:04+00:00] [291/420] user.status longStone (eligible so far: 261)
+[2026-12-20T17:00:09+00:00] [291/420] user.rating longStone
+[2026-12-20T17:00:11+00:00] [292/420] user.status Vip_39 (eligible so far: 262)
+[2026-12-20T17:00:13+00:00] [292/420] user.rating Vip_39
+[2026-12-20T17:00:16+00:00] [293/420] user.status jaiswal64 (eligible so far: 263)
+[2026-12-20T17:00:20+00:00] [293/420] user.rating jaiswal64
+[2026-12-20T17:00:23+00:00] [294/420] user.status abhinav_2211 (eligible so far: 264)
+[2026-12-20T17:00:28+00:00] [294/420] user.rating abhinav_2211
+[2026-12-20T17:00:30+00:00] [295/420] user.status Srijan_24 (eligible so far: 265)
+[2026-12-20T17:00:35+00:00] [295/420] user.rating Srijan_24
+[2026-12-20T17:00:37+00:00] Progress: 266/300 eligible users, ineligible=43
+[2026-12-20T17:00:37+00:00] [296/420] user.status kaviyaravikumar120408 (eligible so far: 266)
+[2026-12-20T17:00:39+00:00] [296/420] user.rating kaviyaravikumar120408
+[2026-12-20T17:00:42+00:00] [297/420] user.status Pavan__ (eligible so far: 267)
+[2026-12-20T17:00:47+00:00] [297/420] user.rating Pavan__
+[2026-12-20T17:00:49+00:00] [298/420] user.status ZepX_D (eligible so far: 268)
+[2026-12-20T17:00:54+00:00] [298/420] user.rating ZepX_D
+[2026-12-20T17:00:56+00:00] [299/420] user.status Befa235 (eligible so far: 269)
+[2026-12-20T17:00:59+00:00]   -> Befa235 skipped: fewer than 20 valid submissions
+[2026-12-20T17:00:59+00:00] [300/420] user.status cykablyatchungus (eligible so far: 269)
+[2026-12-20T17:01:01+00:00] [300/420] user.rating cykablyatchungus
+[2026-12-20T17:01:03+00:00] [301/420] user.status Amritakumari22 (eligible so far: 270)
+[2026-12-20T17:01:08+00:00] [301/420] user.rating Amritakumari22
+[2026-12-20T17:01:11+00:00] [302/420] user.status AvadaKadavra (eligible so far: 271)
+[2026-12-20T17:01:13+00:00] [302/420] user.rating AvadaKadavra
+[2026-12-20T17:01:16+00:00] [303/420] user.status samarthgupta6586 (eligible so far: 272)
+[2026-12-20T17:01:18+00:00] [303/420] user.rating samarthgupta6586
+[2026-12-20T17:01:20+00:00] [304/420] user.status pankajpatel_4 (eligible so far: 273)
+[2026-12-20T17:01:23+00:00] [304/420] user.rating pankajpatel_4
+[2026-12-20T17:01:25+00:00] [305/420] user.status 012345543210 (eligible so far: 274)
+[2026-12-20T17:01:30+00:00] [305/420] user.rating 012345543210
+[2026-12-20T17:01:32+00:00] [306/420] user.status iUjjwalRaj (eligible so far: 275)
+[2026-12-20T17:01:34+00:00]   -> iUjjwalRaj skipped: fewer than 20 valid submissions
+[2026-12-20T17:01:34+00:00] [307/420] user.status ddrari10 (eligible so far: 275)
+[2026-12-20T17:01:37+00:00]   -> ddrari10 skipped: fewer than 20 valid submissions
+[2026-12-20T17:01:37+00:00] [309/420] user.status AmanKmr3000 (eligible so far: 275)
+[2026-12-20T17:01:42+00:00] [309/420] user.rating AmanKmr3000
+[2026-12-20T17:01:44+00:00] Progress: 276/300 eligible users, ineligible=46
+[2026-12-20T17:01:44+00:00] [310/420] user.status AlexanderPilipchuk (eligible so far: 276)
+[2026-12-20T17:01:49+00:00] [310/420] user.rating AlexanderPilipchuk
+[2026-12-20T17:01:51+00:00] [311/420] user.status petla (eligible so far: 277)
+[2026-12-20T17:01:53+00:00] [311/420] user.rating petla
+[2026-12-20T17:01:56+00:00] [313/420] user.status PataNAhiKyun (eligible so far: 278)
+[2026-12-20T17:01:58+00:00] [313/420] user.rating PataNAhiKyun
+[2026-12-20T17:02:01+00:00] [314/420] user.status EtherealMashfe (eligible so far: 279)
+[2026-12-20T17:02:03+00:00] [314/420] user.rating EtherealMashfe
+[2026-12-20T17:02:05+00:00] [315/420] user.status Bijoy00004 (eligible so far: 280)
+[2026-12-20T17:02:08+00:00] [315/420] user.rating Bijoy00004
+[2026-12-20T17:02:10+00:00] [316/420] user.status Infinity_Boy (eligible so far: 281)
+[2026-12-20T17:02:12+00:00] [316/420] user.rating Infinity_Boy
+[2026-12-20T17:02:16+00:00] [317/420] user.status lml_is_subway (eligible so far: 282)
+[2026-12-20T17:02:17+00:00]   -> lml_is_subway skipped: fewer than 20 valid submissions
+[2026-12-20T17:02:17+00:00] [318/420] user.status kanishkRoXs (eligible so far: 282)
+[2026-12-20T17:02:20+00:00]   -> kanishkRoXs skipped: fewer than 20 valid submissions
+[2026-12-20T17:02:20+00:00] [319/420] user.status k_Sakshi_2006 (eligible so far: 282)
+[2026-12-20T17:02:22+00:00] [319/420] user.rating k_Sakshi_2006
+[2026-12-20T17:02:24+00:00] [320/420] user.status local-fish (eligible so far: 283)
+[2026-12-20T17:02:29+00:00] [320/420] user.rating local-fish
+[2026-12-20T17:02:31+00:00] [321/420] user.status anmolking (eligible so far: 284)
+[2026-12-20T17:02:37+00:00] [321/420] user.rating anmolking
+[2026-12-20T17:02:39+00:00] [322/420] user.status 514114Zhao_ruoyi (eligible so far: 285)
+[2026-12-20T17:02:44+00:00] [322/420] user.rating 514114Zhao_ruoyi
+[2026-12-20T17:02:46+00:00] Progress: 286/300 eligible users, ineligible=48
+[2026-12-20T17:02:46+00:00] [323/420] user.status tkt0506tkt (eligible so far: 286)
+[2026-12-20T17:02:52+00:00] [323/420] user.rating tkt0506tkt
+[2026-12-20T17:02:54+00:00] [324/420] user.status 1000ColorsOfLove (eligible so far: 287)
+[2026-12-20T17:02:59+00:00] [324/420] user.rating 1000ColorsOfLove
+[2026-12-20T17:03:01+00:00] [325/420] user.status thienminha5k31 (eligible so far: 288)
+[2026-12-20T17:03:06+00:00] [325/420] user.rating thienminha5k31
+[2026-12-20T17:03:09+00:00] [327/420] user.status Askier_likc (eligible so far: 289)
+[2026-12-20T17:03:13+00:00] [327/420] user.rating Askier_likc
+[2026-12-20T17:03:16+00:00] [328/420] user.status Chel1kozavr (eligible so far: 290)
+[2026-12-20T17:03:20+00:00] [328/420] user.rating Chel1kozavr
+[2026-12-20T17:03:23+00:00] [329/420] user.status vidivada_kumari (eligible so far: 291)
+[2026-12-20T17:03:25+00:00]   -> vidivada_kumari skipped: fewer than 20 valid submissions
+[2026-12-20T17:03:25+00:00] [330/420] user.status ganiAfighter (eligible so far: 291)
+[2026-12-20T17:03:30+00:00] [330/420] user.rating ganiAfighter
+[2026-12-20T17:03:32+00:00] [331/420] user.status Ethereal59 (eligible so far: 292)
+[2026-12-20T17:03:35+00:00] [331/420] user.rating Ethereal59
+[2026-12-20T17:03:37+00:00] [332/420] user.status cookie126607 (eligible so far: 293)
+[2026-12-20T17:03:40+00:00]   -> cookie126607 skipped: fewer than 20 valid submissions
+[2026-12-20T17:03:40+00:00] [333/420] user.status abhirajp0608 (eligible so far: 293)
+[2026-12-20T17:03:42+00:00] [333/420] user.rating abhirajp0608
+[2026-12-20T17:03:44+00:00] [334/420] user.status keerthireddy5960 (eligible so far: 294)
+[2026-12-20T17:03:49+00:00] [334/420] user.rating keerthireddy5960
+[2026-12-20T17:03:51+00:00] Progress: 295/300 eligible users, ineligible=50
+[2026-12-20T17:03:51+00:00] [335/420] user.status Thanos2412 (eligible so far: 295)
+[2026-12-20T17:03:54+00:00] [335/420] user.rating Thanos2412
+[2026-12-20T17:03:56+00:00] [336/420] user.status escobrand (eligible so far: 296)
+[2026-12-20T17:04:01+00:00] [336/420] user.rating escobrand
+[2026-12-20T17:04:03+00:00] [337/420] user.status hitaanshj (eligible so far: 297)
+[2026-12-20T17:04:06+00:00]   -> hitaanshj skipped: fewer than 20 valid submissions
+[2026-12-20T17:04:06+00:00] [338/420] user.status Vladiable (eligible so far: 297)
+[2026-12-20T17:04:10+00:00] [338/420] user.rating Vladiable
+[2026-12-20T17:04:13+00:00] [339/420] user.status AlgoSpectre (eligible so far: 298)
+[2026-12-20T17:04:15+00:00]   -> AlgoSpectre skipped: fewer than 20 valid submissions
+[2026-12-20T17:04:15+00:00] [340/420] user.status Dileepbatta9966 (eligible so far: 298)
+[2026-12-20T17:04:17+00:00] [340/420] user.rating Dileepbatta9966
+[2026-12-20T17:04:20+00:00] [341/420] user.status _younglungling (eligible so far: 299)
+[2026-12-20T17:04:22+00:00] [341/420] user.rating _younglungling
+[2026-12-20T17:04:25+00:00] DONE. Eligible users: 300, ineligible: 52
+[2026-12-20T17:04:25+00:00] Rating band distribution of fetched profiles: {"200": 29, "400": 27, "600": 37, "800": 100, "1000": 71, "1200": 101, "1400": 60, "1600": 35, "1800": 17, "2000": 7, "2200": 2, "2400": 2}

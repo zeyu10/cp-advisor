@@ -1,0 +1,17 @@
+.git
+.gitignore
+.venv
+.env
+__pycache__
+**/__pycache__
+*.pyc
+*.pyo
+.ipynb_checkpoints
+data/raw
+data/qdrant_local
+data/reports
+data/fastembed_cache
+report
+docs
+frontend/node_modules
+frontend/dist

@@ -1,0 +1,687 @@
+[
+  {
+    "doc_id": "cpa-intro-to-dp",
+    "slug": "cpa-intro-to-dp",
+    "title": "CP-Algorithms: Introduction to Dynamic Programming",
+    "source_name": "CP-Algorithms",
+    "source_url": "https://cp-algorithms.com/dynamic_programming/intro-to-dp.html",
+    "source_urls": [
+      "https://cp-algorithms.com/dynamic_programming/intro-to-dp.html"
+    ],
+    "license": "CC BY-SA 4.0",
+    "author": "CP-Algorithms contributors",
+    "tags": [
+      "dp",
+      "dynamic programming"
+    ],
+    "source_type": "external_reference",
+    "chars": 8144,
+    "chunks": 15,
+    "mean_chunk_chars": 645.6
+  },
+  {
+    "doc_id": "cpa-knapsack",
+    "slug": "cpa-knapsack",
+    "title": "CP-Algorithms: Knapsack Problem",
+    "source_name": "CP-Algorithms",
+    "source_url": "https://cp-algorithms.com/dynamic_programming/knapsack.html",
+    "source_urls": [
+      "https://cp-algorithms.com/dynamic_programming/knapsack.html"
+    ],
+    "license": "CC BY-SA 4.0",
+    "author": "CP-Algorithms contributors",
+    "tags": [
+      "dp",
+      "knapsack"
+    ],
+    "source_type": "external_reference",
+    "chars": 8633,
+    "chunks": 16,
+    "mean_chunk_chars": 577.3
+  },
+  {
+    "doc_id": "cpa-longest-increasing-subsequence",
+    "slug": "cpa-longest-increasing-subsequence",
+    "title": "CP-Algorithms: Longest increasing subsequence",
+    "source_name": "CP-Algorithms",
+    "source_url": "https://cp-algorithms.com/dynamic_programming/longest_increasing_subsequence.html",
+    "source_urls": [
+      "https://cp-algorithms.com/dynamic_programming/longest_increasing_subsequence.html"
+    ],
+    "license": "CC BY-SA 4.0",
+    "author": "CP-Algorithms contributors",
+    "tags": [
+      "dp",
+      "lis"
+    ],
+    "source_type": "external_reference",
+    "chars": 15884,
+    "chunks": 30,
+    "mean_chunk_chars": 645.9
+  },
+  {
+    "doc_id": "cpa-divide-and-conquer-dp",
+    "slug": "cpa-divide-and-conquer-dp",
+    "title": "CP-Algorithms: Divide and Conquer DP",
+    "source_name": "CP-Algorithms",
+    "source_url": "https://cp-algorithms.com/dynamic_programming/divide-and-conquer-dp.html",
+    "source_urls": [
+      "https://cp-algorithms.com/dynamic_programming/divide-and-conquer-dp.html"
+    ],
+    "license": "CC BY-SA 4.0",
+    "author": "CP-Algorithms contributors",
+    "tags": [
+      "dp",
+      "divide and conquer"
+    ],
+    "source_type": "external_reference",
+    "chars": 4836,
+    "chunks": 9,
+    "mean_chunk_chars": 605.3
+  },
+  {
+    "doc_id": "cpa-dijkstra",
+    "slug": "cpa-dijkstra",
+    "title": "CP-Algorithms: Dijkstra Algorithm",
+    "source_name": "CP-Algorithms",
+    "source_url": "https://cp-algorithms.com/graph/dijkstra.html",
+    "source_urls": [
+      "https://cp-algorithms.com/graph/dijkstra.html"
+    ],
+    "license": "CC BY-SA 4.0",
+    "author": "CP-Algorithms contributors",
+    "tags": [
+      "graphs",
+      "shortest paths",
+      "dijkstra"
+    ],
+    "source_type": "external_reference",
+    "chars": 10266,
+    "chunks": 19,
+    "mean_chunk_chars": 639.9
+  },
+  {
+    "doc_id": "cpa-dijkstra-sparse",
+    "slug": "cpa-dijkstra-sparse",
+    "title": "CP-Algorithms: Dijkstra on sparse graphs",
+    "source_name": "CP-Algorithms",
+    "source_url": "https://cp-algorithms.com/graph/dijkstra_sparse.html",
+    "source_urls": [
+      "https://cp-algorithms.com/graph/dijkstra_sparse.html"
+    ],
+    "license": "CC BY-SA 4.0",
+    "author": "CP-Algorithms contributors",
+    "tags": [
+      "graphs",
+      "shortest paths",
+      "dijkstra"
+    ],
+    "source_type": "external_reference",
+    "chars": 7286,
+    "chunks": 12,
+    "mean_chunk_chars": 705.6
+  },
+  {
+    "doc_id": "cpa-breadth-first-search",
+    "slug": "cpa-breadth-first-search",
+    "title": "CP-Algorithms: Breadth-first search",
+    "source_name": "CP-Algorithms",
+    "source_url": "https://cp-algorithms.com/graph/breadth-first-search.html",
+    "source_urls": [
+      "https://cp-algorithms.com/graph/breadth-first-search.html"
+    ],
+    "license": "CC BY-SA 4.0",
+    "author": "CP-Algorithms contributors",
+    "tags": [
+      "graphs",
+      "bfs"
+    ],
+    "source_type": "external_reference",
+    "chars": 8516,
+    "chunks": 15,
+    "mean_chunk_chars": 679.9
+  },
+  {
+    "doc_id": "cpa-depth-first-search",
+    "slug": "cpa-depth-first-search",
+    "title": "CP-Algorithms: Depth First Search",
+    "source_name": "CP-Algorithms",
+    "source_url": "https://cp-algorithms.com/graph/depth-first-search.html",
+    "source_urls": [
+      "https://cp-algorithms.com/graph/depth-first-search.html"
+    ],
+    "license": "CC BY-SA 4.0",
+    "author": "CP-Algorithms contributors",
+    "tags": [
+      "graphs",
+      "dfs"
+    ],
+    "source_type": "external_reference",
+    "chars": 8426,
+    "chunks": 15,
+    "mean_chunk_chars": 668.7
+  },
+  {
+    "doc_id": "cpa-topological-sort",
+    "slug": "cpa-topological-sort",
+    "title": "CP-Algorithms: Topological Sorting",
+    "source_name": "CP-Algorithms",
+    "source_url": "https://cp-algorithms.com/graph/topological-sort.html",
+    "source_urls": [
+      "https://cp-algorithms.com/graph/topological-sort.html"
+    ],
+    "license": "CC BY-SA 4.0",
+    "author": "CP-Algorithms contributors",
+    "tags": [
+      "graphs",
+      "topological sort"
+    ],
+    "source_type": "external_reference",
+    "chars": 5422,
+    "chunks": 9,
+    "mean_chunk_chars": 697.3
+  },
+  {
+    "doc_id": "cpa-bellman-ford",
+    "slug": "cpa-bellman-ford",
+    "title": "CP-Algorithms: Bellman-Ford Algorithm",
+    "source_name": "CP-Algorithms",
+    "source_url": "https://cp-algorithms.com/graph/bellman_ford.html",
+    "source_urls": [
+      "https://cp-algorithms.com/graph/bellman_ford.html"
+    ],
+    "license": "CC BY-SA 4.0",
+    "author": "CP-Algorithms contributors",
+    "tags": [
+      "graphs",
+      "shortest paths",
+      "bellman-ford"
+    ],
+    "source_type": "external_reference",
+    "chars": 15179,
+    "chunks": 24,
+    "mean_chunk_chars": 729.8
+  },
+  {
+    "doc_id": "cpa-floyd-warshall",
+    "slug": "cpa-floyd-warshall",
+    "title": "CP-Algorithms: Floyd-Warshall Algorithm",
+    "source_name": "CP-Algorithms",
+    "source_url": "https://cp-algorithms.com/graph/all-pair-shortest-path-floyd-warshall.html",
+    "source_urls": [
+      "https://cp-algorithms.com/graph/all-pair-shortest-path-floyd-warshall.html"
+    ],
+    "license": "CC BY-SA 4.0",
+    "author": "CP-Algorithms contributors",
+    "tags": [
+      "graphs",
+      "shortest paths",
+      "floyd-warshall"
+    ],
+    "source_type": "external_reference",
+    "chars": 9881,
+    "chunks": 16,
+    "mean_chunk_chars": 716.1
+  },
+  {
+    "doc_id": "cpa-mst-kruskal",
+    "slug": "cpa-mst-kruskal",
+    "title": "CP-Algorithms: Minimum spanning tree - Kruskal's algorithm",
+    "source_name": "CP-Algorithms",
+    "source_url": "https://cp-algorithms.com/graph/mst_kruskal.html",
+    "source_urls": [
+      "https://cp-algorithms.com/graph/mst_kruskal.html"
+    ],
+    "license": "CC BY-SA 4.0",
+    "author": "CP-Algorithms contributors",
+    "tags": [
+      "graphs",
+      "mst",
+      "dsu"
+    ],
+    "source_type": "external_reference",
+    "chars": 7386,
+    "chunks": 12,
+    "mean_chunk_chars": 689.6
+  },
+  {
+    "doc_id": "cpa-strongly-connected-components",
+    "slug": "cpa-strongly-connected-components",
+    "title": "CP-Algorithms: Strongly connected components and the condensation graph",
+    "source_name": "CP-Algorithms",
+    "source_url": "https://cp-algorithms.com/graph/strongly-connected-components.html",
+    "source_urls": [
+      "https://cp-algorithms.com/graph/strongly-connected-components.html"
+    ],
+    "license": "CC BY-SA 4.0",
+    "author": "CP-Algorithms contributors",
+    "tags": [
+      "graphs",
+      "scc"
+    ],
+    "source_type": "external_reference",
+    "chars": 26210,
+    "chunks": 42,
+    "mean_chunk_chars": 790.7
+  },
+  {
+    "doc_id": "cpa-lca",
+    "slug": "cpa-lca",
+    "title": "CP-Algorithms: Lowest Common Ancestor - $O(\\sqrt{N})$ and $O(\\log N)$ with $O(N)$ preprocessing",
+    "source_name": "CP-Algorithms",
+    "source_url": "https://cp-algorithms.com/graph/lca.html",
+    "source_urls": [
+      "https://cp-algorithms.com/graph/lca.html"
+    ],
+    "license": "CC BY-SA 4.0",
+    "author": "CP-Algorithms contributors",
+    "tags": [
+      "trees",
+      "lca"
+    ],
+    "source_type": "external_reference",
+    "chars": 5985,
+    "chunks": 9,
+    "mean_chunk_chars": 763.6
+  },
+  {
+    "doc_id": "cpa-dinic",
+    "slug": "cpa-dinic",
+    "title": "CP-Algorithms: Maximum flow - Dinic's algorithm",
+    "source_name": "CP-Algorithms",
+    "source_url": "https://cp-algorithms.com/graph/dinic.html",
+    "source_urls": [
+      "https://cp-algorithms.com/graph/dinic.html"
+    ],
+    "license": "CC BY-SA 4.0",
+    "author": "CP-Algorithms contributors",
+    "tags": [
+      "graphs",
+      "max flow"
+    ],
+    "source_type": "external_reference",
+    "chars": 8010,
+    "chunks": 16,
+    "mean_chunk_chars": 557.8
+  },
+  {
+    "doc_id": "cpa-disjoint-set-union",
+    "slug": "cpa-disjoint-set-union",
+    "title": "CP-Algorithms: Disjoint Set Union",
+    "source_name": "CP-Algorithms",
+    "source_url": "https://cp-algorithms.com/data_structures/disjoint_set_union.html",
+    "source_urls": [
+      "https://cp-algorithms.com/data_structures/disjoint_set_union.html"
+    ],
+    "license": "CC BY-SA 4.0",
+    "author": "CP-Algorithms contributors",
+    "tags": [
+      "data structures",
+      "dsu"
+    ],
+    "source_type": "external_reference",
+    "chars": 28068,
+    "chunks": 49,
+    "mean_chunk_chars": 726.1
+  },
+  {
+    "doc_id": "cpa-segment-tree",
+    "slug": "cpa-segment-tree",
+    "title": "CP-Algorithms: Segment Tree",
+    "source_name": "CP-Algorithms",
+    "source_url": "https://cp-algorithms.com/data_structures/segment_tree.html",
+    "source_urls": [
+      "https://cp-algorithms.com/data_structures/segment_tree.html"
+    ],
+    "license": "CC BY-SA 4.0",
+    "author": "CP-Algorithms contributors",
+    "tags": [
+      "data structures",
+      "segment tree"
+    ],
+    "source_type": "external_reference",
+    "chars": 64603,
+    "chunks": 108,
+    "mean_chunk_chars": 784.7
+  },
+  {
+    "doc_id": "cpa-fenwick",
+    "slug": "cpa-fenwick",
+    "title": "CP-Algorithms: Fenwick Tree",
+    "source_name": "CP-Algorithms",
+    "source_url": "https://cp-algorithms.com/data_structures/fenwick.html",
+    "source_urls": [
+      "https://cp-algorithms.com/data_structures/fenwick.html"
+    ],
+    "license": "CC BY-SA 4.0",
+    "author": "CP-Algorithms contributors",
+    "tags": [
+      "data structures",
+      "fenwick",
+      "bit"
+    ],
+    "source_type": "external_reference",
+    "chars": 15763,
+    "chunks": 25,
+    "mean_chunk_chars": 719.7
+  },
+  {
+    "doc_id": "cpa-sparse-table",
+    "slug": "cpa-sparse-table",
+    "title": "CP-Algorithms: Sparse Table",
+    "source_name": "CP-Algorithms",
+    "source_url": "https://cp-algorithms.com/data_structures/sparse-table.html",
+    "source_urls": [
+      "https://cp-algorithms.com/data_structures/sparse-table.html"
+    ],
+    "license": "CC BY-SA 4.0",
+    "author": "CP-Algorithms contributors",
+    "tags": [
+      "data structures",
+      "rmq"
+    ],
+    "source_type": "external_reference",
+    "chars": 7107,
+    "chunks": 10,
+    "mean_chunk_chars": 761.1
+  },
+  {
+    "doc_id": "cpa-binary-search",
+    "slug": "cpa-binary-search",
+    "title": "CP-Algorithms: Binary search",
+    "source_name": "CP-Algorithms",
+    "source_url": "https://cp-algorithms.com/num_methods/binary_search.html",
+    "source_urls": [
+      "https://cp-algorithms.com/num_methods/binary_search.html"
+    ],
+    "license": "CC BY-SA 4.0",
+    "author": "CP-Algorithms contributors",
+    "tags": [
+      "binary search"
+    ],
+    "source_type": "external_reference",
+    "chars": 16411,
+    "chunks": 27,
+    "mean_chunk_chars": 709.0
+  },
+  {
+    "doc_id": "cpa-ternary-search",
+    "slug": "cpa-ternary-search",
+    "title": "CP-Algorithms: Ternary Search",
+    "source_name": "CP-Algorithms",
+    "source_url": "https://cp-algorithms.com/num_methods/ternary_search.html",
+    "source_urls": [
+      "https://cp-algorithms.com/num_methods/ternary_search.html"
+    ],
+    "license": "CC BY-SA 4.0",
+    "author": "CP-Algorithms contributors",
+    "tags": [
+      "binary search",
+      "ternary search"
+    ],
+    "source_type": "external_reference",
+    "chars": 7694,
+    "chunks": 12,
+    "mean_chunk_chars": 714.1
+  },
+  {
+    "doc_id": "cpa-prefix-function",
+    "slug": "cpa-prefix-function",
+    "title": "CP-Algorithms: Prefix function. Knuth–Morris–Pratt algorithm",
+    "source_name": "CP-Algorithms",
+    "source_url": "https://cp-algorithms.com/string/prefix-function.html",
+    "source_urls": [
+      "https://cp-algorithms.com/string/prefix-function.html"
+    ],
+    "license": "CC BY-SA 4.0",
+    "author": "CP-Algorithms contributors",
+    "tags": [
+      "strings",
+      "kmp"
+    ],
+    "source_type": "external_reference",
+    "chars": 20730,
+    "chunks": 34,
+    "mean_chunk_chars": 733.1
+  },
+  {
+    "doc_id": "cpa-string-hashing",
+    "slug": "cpa-string-hashing",
+    "title": "CP-Algorithms: String Hashing",
+    "source_name": "CP-Algorithms",
+    "source_url": "https://cp-algorithms.com/string/string-hashing.html",
+    "source_urls": [
+      "https://cp-algorithms.com/string/string-hashing.html"
+    ],
+    "license": "CC BY-SA 4.0",
+    "author": "CP-Algorithms contributors",
+    "tags": [
+      "strings",
+      "hashing"
+    ],
+    "source_type": "external_reference",
+    "chars": 11143,
+    "chunks": 18,
+    "mean_chunk_chars": 727.9
+  },
+  {
+    "doc_id": "cpa-binary-exponentiation",
+    "slug": "cpa-binary-exponentiation",
+    "title": "CP-Algorithms: Binary Exponentiation",
+    "source_name": "CP-Algorithms",
+    "source_url": "https://cp-algorithms.com/algebra/binary-exp.html",
+    "source_urls": [
+      "https://cp-algorithms.com/algebra/binary-exp.html"
+    ],
+    "license": "CC BY-SA 4.0",
+    "author": "CP-Algorithms contributors",
+    "tags": [
+      "math",
+      "binary exponentiation"
+    ],
+    "source_type": "external_reference",
+    "chars": 11379,
+    "chunks": 18,
+    "mean_chunk_chars": 729.6
+  },
+  {
+    "doc_id": "cpa-sieve-of-eratosthenes",
+    "slug": "cpa-sieve-of-eratosthenes",
+    "title": "CP-Algorithms: Sieve of Eratosthenes",
+    "source_name": "CP-Algorithms",
+    "source_url": "https://cp-algorithms.com/algebra/sieve-of-eratosthenes.html",
+    "source_urls": [
+      "https://cp-algorithms.com/algebra/sieve-of-eratosthenes.html"
+    ],
+    "license": "CC BY-SA 4.0",
+    "author": "CP-Algorithms contributors",
+    "tags": [
+      "math",
+      "number theory"
+    ],
+    "source_type": "external_reference",
+    "chars": 13736,
+    "chunks": 24,
+    "mean_chunk_chars": 688.4
+  },
+  {
+    "doc_id": "cpa-binomial-coefficients",
+    "slug": "cpa-binomial-coefficients",
+    "title": "CP-Algorithms: Binomial Coefficients",
+    "source_name": "CP-Algorithms",
+    "source_url": "https://cp-algorithms.com/combinatorics/binomial-coefficients.html",
+    "source_urls": [
+      "https://cp-algorithms.com/combinatorics/binomial-coefficients.html"
+    ],
+    "license": "CC BY-SA 4.0",
+    "author": "CP-Algorithms contributors",
+    "tags": [
+      "math",
+      "combinatorics"
+    ],
+    "source_type": "external_reference",
+    "chars": 10797,
+    "chunks": 19,
+    "mean_chunk_chars": 632.3
+  },
+  {
+    "doc_id": "cur-codeforces-tag-guide",
+    "slug": "cur-codeforces-tag-guide",
+    "title": "Codeforces Tag Reference and Learning Order",
+    "source_name": "Original synthesis (SWE402 project author)",
+    "source_url": "https://codeforces.com/problemset/tags",
+    "source_urls": [
+      "https://codeforces.com/problemset/tags",
+      "https://cp-algorithms.com/"
+    ],
+    "license": "CC BY 4.0 (original text)",
+    "author": "SWE402 Project Author",
+    "tags": [
+      "tags",
+      "topics",
+      "learning path"
+    ],
+    "source_type": "curated_guide",
+    "chars": 2577,
+    "chunks": 5,
+    "mean_chunk_chars": 510.8
+  },
+  {
+    "doc_id": "cur-common-bugs-and-debugging",
+    "slug": "cur-common-bugs-and-debugging",
+    "title": "Common Competitive Programming Bugs and Debugging Checklist",
+    "source_name": "Original synthesis (SWE402 project author)",
+    "source_url": "https://cp-algorithms.com/",
+    "source_urls": [
+      "https://cp-algorithms.com/"
+    ],
+    "license": "CC BY 4.0 (original text)",
+    "author": "SWE402 Project Author",
+    "tags": [
+      "debugging",
+      "implementation",
+      "array bounds",
+      "overflow"
+    ],
+    "source_type": "curated_guide",
+    "chars": 4714,
+    "chunks": 9,
+    "mean_chunk_chars": 538.9
+  },
+  {
+    "doc_id": "cur-complexity-and-constraints",
+    "slug": "cur-complexity-and-constraints",
+    "title": "Reading Constraints to Estimate Time Complexity",
+    "source_name": "Original synthesis (SWE402 project author)",
+    "source_url": "https://cp-algorithms.com/",
+    "source_urls": [
+      "https://cp-algorithms.com/"
+    ],
+    "license": "CC BY 4.0 (original text)",
+    "author": "SWE402 Project Author",
+    "tags": [
+      "complexity",
+      "constraints",
+      "time limit"
+    ],
+    "source_type": "curated_guide",
+    "chars": 2030,
+    "chunks": 3,
+    "mean_chunk_chars": 661.7
+  },
+  {
+    "doc_id": "cur-contest-rules-and-fair-play",
+    "slug": "cur-contest-rules-and-fair-play",
+    "title": "Contest Rules and Fair-Play Guidance (Codeforces and ICPC Summary)",
+    "source_name": "Curated summary of public contest rules (verify official pages)",
+    "source_url": "https://codeforces.com/terms",
+    "source_urls": [
+      "https://codeforces.com/terms",
+      "https://icpc.global/regionals/rules"
+    ],
+    "license": "CC BY 4.0 (original summary); official rules remain with their owners",
+    "author": "SWE402 Project Author",
+    "tags": [
+      "rules",
+      "fair play",
+      "contest ethics"
+    ],
+    "source_type": "curated_guide",
+    "chars": 2721,
+    "chunks": 6,
+    "mean_chunk_chars": 478.3
+  },
+  {
+    "doc_id": "cur-graph-algorithm-selection",
+    "slug": "cur-graph-algorithm-selection",
+    "title": "Choosing Graph Algorithms - BFS, DFS, Dijkstra, Bellman-Ford and Floyd-Warshall",
+    "source_name": "Original synthesis (SWE402 project author)",
+    "source_url": "https://cp-algorithms.com/graph/dijkstra.html",
+    "source_urls": [
+      "https://cp-algorithms.com/graph/dijkstra.html",
+      "https://cp-algorithms.com/graph/bellman_ford.html",
+      "https://cp-algorithms.com/graph/breadth-first-search.html",
+      "https://cp-algorithms.com/graph/all-pair-shortest-path-floyd-warshall.html"
+    ],
+    "license": "CC BY 4.0 (original text); underlying references CC BY-SA 4.0",
+    "author": "SWE402 Project Author",
+    "tags": [
+      "graphs",
+      "shortest paths",
+      "dijkstra",
+      "bfs",
+      "bellman-ford",
+      "floyd-warshall"
+    ],
+    "source_type": "curated_guide",
+    "chars": 3234,
+    "chunks": 6,
+    "mean_chunk_chars": 566.5
+  },
+  {
+    "doc_id": "cur-interval-dynamic-programming",
+    "slug": "cur-interval-dynamic-programming",
+    "title": "Interval Dynamic Programming - Overview and Complexity",
+    "source_name": "Original synthesis (SWE402 project author)",
+    "source_url": "https://cp-algorithms.com/dynamic_programming/intro-to-dp.html",
+    "source_urls": [
+      "https://cp-algorithms.com/dynamic_programming/intro-to-dp.html",
+      "https://cp-algorithms.com/dynamic_programming/knuth-optimization.html"
+    ],
+    "license": "CC BY 4.0 (original text); underlying references CC BY-SA 4.0",
+    "author": "SWE402 Project Author",
+    "tags": [
+      "dp",
+      "dynamic programming",
+      "interval dp",
+      "complexity"
+    ],
+    "source_type": "curated_guide",
+    "chars": 4151,
+    "chunks": 7,
+    "mean_chunk_chars": 588.3
+  },
+  {
+    "doc_id": "cur-study-planning-guide",
+    "slug": "cur-study-planning-guide",
+    "title": "Deliberate Practice Study Planning Guide for Algorithm Contest Learners",
+    "source_name": "Original synthesis (SWE402 project author)",
+    "source_url": "https://codeforces.com/problemset",
+    "source_urls": [
+      "https://codeforces.com/problemset",
+      "https://cp-algorithms.com/"
+    ],
+    "license": "CC BY 4.0 (original text)",
+    "author": "SWE402 Project Author",
+    "tags": [
+      "study plan",
+      "practice",
+      "recommendation",
+      "rating"
+    ],
+    "source_type": "curated_guide",
+    "chars": 3086,
+    "chunks": 6,
+    "mean_chunk_chars": 509.7
+  }
+]
