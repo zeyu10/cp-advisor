@@ -1,12 +1,12 @@
 services:
   frontend:
-    image: ${DOCKERHUB_USER:-your-dockerhub}/cp-advisor-frontend:${IMAGE_TAG:-latest}
+    image: ${DOCKERHUB_USER:-zeyu10}/cp-advisor-frontend:${IMAGE_TAG:-latest}
     build:
       context: .
       dockerfile: frontend/Dockerfile
 
   backend:
-    image: ${DOCKERHUB_USER:-your-dockerhub}/cp-advisor-backend:${IMAGE_TAG:-latest}
+    image: ${DOCKERHUB_USER:-zeyu10}/cp-advisor-backend:${IMAGE_TAG:-latest}
     build:
       context: .
       dockerfile: backend/Dockerfile

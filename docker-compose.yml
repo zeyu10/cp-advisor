@@ -2,7 +2,7 @@ name: cp-advisor
 
 services:
   frontend:
-    image: ${DOCKERHUB_USER:-your-dockerhub}/cp-advisor-frontend:${IMAGE_TAG:-latest}
+    image: ${DOCKERHUB_USER:-zeyu10}/cp-advisor-frontend:${IMAGE_TAG:-latest}
     container_name: cp-advisor-frontend
     ports:
       - "8501:8501"
@@ -12,7 +12,7 @@ services:
     restart: unless-stopped
 
   backend:
-    image: ${DOCKERHUB_USER:-your-dockerhub}/cp-advisor-backend:${IMAGE_TAG:-latest}
+    image: ${DOCKERHUB_USER:-zeyu10}/cp-advisor-backend:${IMAGE_TAG:-latest}
     container_name: cp-advisor-backend
     ports:
       - "8000:8000"
