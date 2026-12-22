@@ -286,7 +286,7 @@ The response contains `plan_steps`, the executed `tool_calls` trace (with timing
 | Agent run (E2E, Docker Compose + Gemini) | handle `tkt0506tkt` · 13 tool calls · plan `6b29240936459a07341e6f2a` · report `6b29240936459a07341e6f2b` · 2330-char Gemini answer · latency 14075 ms |
 | E2E checks (Docker Compose stack pulled from Docker Hub: frontend + backend + MongoDB + Qdrant + Gemini) | 35/35 passed in 30.0 s |
 
-Run the notebook for the full tables and figures, and see `report/main.tex` for the complete report.
+Run the notebook for the full tables and figures, and see `submission/DSC2409006_SWE402_Report.pdf` for the complete report.
 
 ## 9. Testing
 
