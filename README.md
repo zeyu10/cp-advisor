@@ -283,8 +283,8 @@ The response contains `plan_steps`, the executed `tool_calls` trace (with timing
 | Top-K hit rates (test) | Top-3 0.9416 · Top-5 0.9752 · Top-10 0.9955 (random baseline 0.3289) |
 | RAG evaluation (9 questions, Gemini answers + LLM judge) | Precision@3 0.958 · Hit@3 100% · grounded 100% · citations/answer 3.0 · keyword coverage 0.896 · LLM-judge relevance 5.00/5 · correct abstention 100% |
 | RAG corpus | 33 documents → 645 chunks (min 127, median 781, mean 702.8, max 1045 characters) · fastembed all-MiniLM-L6-v2 (384-d) · Qdrant cosine |
-| Agent run (E2E, Docker Compose + Gemini) | handle `tkt0506tkt` · 13 tool calls · plan `6b29240936459a07341e6f2a` · report `6b29240936459a07341e6f2b` · 2330-char Gemini answer · latency 14075 ms |
-| E2E checks (Docker Compose stack pulled from Docker Hub: frontend + backend + MongoDB + Qdrant + Gemini) | 35/35 passed in 30.0 s |
+| Agent run (E2E, Docker Compose + Gemini) | handle `tkt0506tkt` · 13 tool calls · plan `6b2a9288cb6a39cb87f2a50f` · report `6b2a9288cb6a39cb87f2a510` · 2302-char Gemini answer · latency 15564 ms |
+| E2E checks (Docker Compose stack pulled from Docker Hub: frontend + backend + MongoDB + Qdrant + Gemini) | 35/35 passed in 85.2 s |
 
 Run the notebook for the full tables and figures, and see `submission/DSC2409006_SWE402_Report.pdf` for the complete report.
 
@@ -298,7 +298,7 @@ Run the notebook for the full tables and figures, and see `submission/DSC2409006
 .venv\Scripts\python scripts\e2e_check.py
 ```
 
-Latest end-to-end run: **35/35 checks passed in 30.0 s on the Docker Compose stack (Docker Desktop, images pulled from Docker Hub; agent latency 14075 ms, mode `gemini`)**.
+Latest end-to-end run: **35/35 checks passed in 85.2 s on the Docker Compose stack (Docker Desktop, images pulled from Docker Hub; agent latency 15564 ms, mode `gemini`)**.
 
 ## 10. License
 
