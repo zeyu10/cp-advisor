@@ -30,15 +30,17 @@ CP Advisor is a full-stack AI study assistant for algorithm-contest learners. A 
 │   ├── nginx.conf                  # Static app + same-origin backend proxy
 │   └── Dockerfile                  # Multi-stage React build and Nginx runtime
 ├── submission/
-│   └── DSC2409006_SWE402_Jupyter_Notebook.ipynb  # executed notebook: Tasks 2a & 2b
+│   ├── DSC2409006_SWE402_Assignment.pdf          # cover page + marking rubric
+│   ├── DSC2409006_SWE402_Jupyter_Notebook.ipynb  # executed notebook
+│   ├── DSC2409006_SWE402_Report.pdf              # report
+│   └── DSC2409006_SWE402_Demo_Video.mp4          # demonstration video
 ├── scripts/
 │   ├── scrape_codeforces.py        # rate-limited Codeforces API collection (resumable)
 │   ├── fetch_documents.py          # downloads 26 CP-Algorithms pages
 │   ├── prepare_documents.py        # HTML -> clean text -> heading-aware chunks
 │   ├── build_dataset.py            # cleaning, leak-free point-in-time features, negative sampling
 │   ├── evaluate_rag.py             # RAG evaluation on 9 test questions
-│   ├── e2e_check.py                # end-to-end smoke check against running services
-│   └── ...                         # report/assets helpers
+│   └── e2e_check.py                # end-to-end smoke check against running services
 ├── data/
 │   ├── raw/                        # Codeforces API cache (large user files git-ignored)
 │   ├── documents/                  # raw HTML, curated guides, cleaned markdown
@@ -61,11 +63,11 @@ CP Advisor is a full-stack AI study assistant for algorithm-contest learners. A 
 Browser
   │  HTTP
   ▼
-[frontend container :8501]  React UI (Study Advisor · Knowledge Q&A · Predict · Plans & History · Insights)
+[frontend container :8501]  React UI (Study advisor · Knowledge base · Problem predictor · Plans & history · Model insights · About & API)
   │  REST/JSON
   ▼
 [backend container :8000]  FastAPI
-  ├── /predict ──────────────► Prediction model (joblib Pipeline: imputer → scaler → classifier + calibration)
+  ├── /predict ──────────────► Prediction model (joblib Pipeline: imputer → scaler → XGBoost classifier)
   ├── /rag/query ────────────► RAG pipeline: fastembed MiniLM (384-d) → Qdrant cosine search → answer + [n] citations
   │                                   │                              │
   │                                   │                              └──► [qdrant container :6333]  cp_knowledge_chunks (645 chunks)
@@ -129,7 +131,7 @@ docker compose ps
 
 To stop: `docker compose down` (add `-v` to also delete the MongoDB/Qdrant volumes).
 
-The published frontend image may not include unpushed local changes. To run this React version from source, build the local images with the override below.
+The published frontend image is the React/Vite build served by Nginx on port 8501; by default the Compose stack pulls both published images. To run this React version from source, build the local images with the override below.
 
 ### 4.1 Docker Hub images
 
@@ -166,7 +168,7 @@ pip install -r backend/requirements.txt -r requirements-dev.txt
 npm --prefix frontend install
 ```
 
-For local runs leave `MONGODB_URI` empty to use the built-in **mongomock** fallback, and leave `QDRANT_URL` empty to use **embedded Qdrant** storage under `data/qdrant_local/` (no external services needed). Without `GEMINI_API_KEY` the agent runs a deterministic rule-based planner and the RAG pipeline uses extractive answers with the same citations; the UI clearly labels the mode as `offline_rules` / `offline_extractive`.
+For local runs, set `MONGODB_URI` and `QDRANT_URL` to empty in `.env` (or leave them unset) to use the built-in **mongomock** fallback and **embedded Qdrant** storage under `data/qdrant_local/` (no external services needed). If you copied `.env.example`, clear those two values first. Without `GEMINI_API_KEY` the agent runs a deterministic rule-based planner and the RAG pipeline uses extractive answers with the same citations; the UI shows `Offline AI` / `Offline mode` and the backend mode `offline_extractive`.
 
 ```powershell
 # Terminal 1 – backend (from repository root)
@@ -205,6 +207,7 @@ python scripts/e2e_check.py --backend http://127.0.0.1:8000 --frontend http://12
 | `MONGODB_URI` | *(empty)* | e.g. `mongodb://mongodb:27017` in Compose. Empty → mongomock fallback. |
 | `MONGODB_DB` | `cp_advisor` | Database name. |
 | `QDRANT_URL` | *(empty)* | e.g. `http://qdrant:6333` in Compose. Empty → embedded local Qdrant at `QDRANT_LOCAL_PATH`. |
+| `QDRANT_LOCAL_PATH` | `data/qdrant_local` | Local storage path used when `QDRANT_URL` is empty. |
 | `QDRANT_API_KEY` | *(empty)* | Optional Qdrant Cloud key. |
 | `QDRANT_COLLECTION` | `cp_knowledge_chunks` | Qdrant collection name. |
 | `EMBEDDING_MODEL` | `sentence-transformers/all-MiniLM-L6-v2` | fastembed model (384-d). |
